@@ -1,0 +1,107 @@
+==============================================================================
+STAGE 5. FINAL MODEL, DIAGNOSTICS AND THE HIDDEN TEST SET
+==============================================================================
+
+Error profile from out-of-fold predictions, mean of ten repeats (seconds unless stated)
+                                       R model  Final blend
+mse                                28,084.2530  27,698.7446
+rmse_s                                167.5830     166.4291
+mae_s                                 109.7648     108.1459
+p90_abs_error_s                       213.5849     209.6949
+p95_abs_error_s                       287.0354     284.7489
+p99_abs_error_s                       630.6425     631.7568
+bias_s                                 -0.7061       1.1399
+n_severe                               62.0000      62.0000
+mae_ordinary_s                        100.6992      98.7630
+mae_severe_s                          372.5204     380.0994
+share_of_squared_error_from_severe      0.3789       0.3888
+
+Error of the final blend by delay at Sheffield
+            sheffield_delay_band  journeys   rmse_s  bias_s  share_of_squared_error
+shef_delay                                                                         
+(-300, 0]              -300 to 0       380 149.5340  5.8030                  0.1650
+(0, 100]                0 to 100       540 155.5680  1.3640                  0.2540
+(100, 200]            100 to 200       402 174.9290  0.6900                  0.2390
+(200, 400]            200 to 400       345 159.4970 -4.6530                  0.1700
+(400, 600]            400 to 600       102 185.2330  3.2950                  0.0680
+(600, 4000]          600 to 4000        90 243.7810  1.8790                  0.1040
+
+Error of the final blend by hour
+hour_key       7        8        9        10       11       12       13       14       15       16       17       18       19       20
+journeys 103.0000 116.0000 119.0000 139.0000 140.0000 149.0000 130.0000 145.0000 138.0000 139.0000 144.0000 137.0000 122.0000 138.0000
+rmse_s   155.1000 128.8000 110.0000 135.0000 224.4000 189.0000 175.6000 110.7000 207.3000 117.9000 232.0000 131.0000 158.4000 168.9000
+bias_s     6.1000  12.9000 -15.1000  -7.4000 -19.7000  18.8000  18.0000 -28.1000  -2.9000   2.2000  45.2000  -2.7000  -2.4000  -9.0000
+
+How concentrated the squared error is
+                                                      0
+journeys                                     1,859.0000
+share_of_squared_error_from_worst_1_percent      0.3858
+share_from_worst_5_percent                       0.6023
+mse_all                                     27,698.7446
+mse_without_worst_1_percent                 17,187.4986
+mean_increment_of_worst_1_percent_s            638.1579
+
+Paired difference in mean absolute error against the R model (seconds, negative is better)
+                                       model  mean_difference  ci_low  ci_high  p_value  share_of_folds_better
+0               Blend of four models (final)          -1.6190 -3.0770  -0.1610   0.0300                 0.8400
+1  Rebuilt features, XGBoost with Huber loss          -2.7630 -4.6490  -0.8780   0.0050                 0.9400
+
+Predictions for the 465 test journeys (seconds)
+       final blend  R model refitted in Python  Sheffield delay of the test journeys  training Nottingham delay
+count     465.0000                    465.0000                              465.0000                 1,859.0000
+mean      -71.7000                    -68.5000                              171.6000                   -76.8000
+std       263.6000                    265.7000                              277.9000                   306.4000
+min      -331.7000                   -361.9000                             -243.0000                  -442.0000
+25%      -194.4000                   -191.7000                               16.0000                  -251.0000
+50%      -142.2000                   -139.7000                              107.0000                  -156.0000
+75%       -52.5000                    -46.0000                              238.0000                   -13.0000
+max     1,785.1000                  1,789.9000                            2,012.0000                 3,419.0000
+
+Agreement between the four members on the test journeys (correlation)
+                                             R model without row-order features  Rebuilt features, XGBoost with Huber loss  Rebuilt features, random forest  Broken stick, then XGBoost on the remainder
+R model without row-order features                                       1.0000                                     0.9910                           0.9900                                       0.9910
+Rebuilt features, XGBoost with Huber loss                                0.9910                                     1.0000                           0.9960                                       0.9960
+Rebuilt features, random forest                                          0.9900                                     0.9960                           1.0000                                       0.9950
+Broken stick, then XGBoost on the remainder                              0.9910                                     0.9960                           0.9950                                       1.0000
+
+Share of split gain in the boosted model on the rebuilt features (top 10)
+                  feature  share_of_gain
+0              shef_delay         0.1220
+1               max_delay         0.0590
+2       last_dwell_excess         0.0510
+3          delay_1_before         0.0460
+4                sd_delay         0.0430
+5      leeds_av_delay_dev         0.0430
+6          delay_2_before         0.0410
+7       nottingham_trains         0.0380
+8  sheffield_av_delay_dev         0.0370
+9              mean_delay         0.0370
+
+Consistency of the saved submissions with their official scores
+                             files  consistent_with_scores  smallest_eigenvalue  correlation_week_4_with_week_5
+0                         as saved                   False         -14,293.4540                          0.0806
+1  week 4 put back into test order                    True             188.7677                          0.9942
+
+Hidden-test MSE of blends of the group's submissions, computed exactly from the official scores
+                                                  blend  exact_test_mse  change_from_week_5
+0                 week 5 alone (best single submission)     28,078.0000              0.0000
+1                      week 4 and week 5, equal weights     27,916.5763             -0.0057
+2                       weeks 3, 4 and 5, equal weights     27,937.8730             -0.0050
+3                               all five, equal weights     27,897.4630             -0.0064
+4  best weights found with the test scores (optimistic)     27,717.7779             -0.0128
+
+Agreement of the rebuild's test predictions with the group's files
+        correlation_with_rebuild  rms_difference_s
+week 2                    0.9590           82.1630
+week 3                    0.9780           57.7900
+week 4                    0.9910           55.3960
+week 5                    0.9950           26.5870
+final                     0.9940           29.4710
+
+Range that the official score of the rebuild must lie in (it cannot be narrowed without the labels)
+                                                                    0
+mse_of_closest_blend                                      28,064.5000
+rms_distance_from_span_s                                      25.0000
+lower_bound                                               20,356.3000
+upper_bound                                               37,025.8000
+python_refit_of_r_model_rms_difference_from_week_5_file_s     13.7000

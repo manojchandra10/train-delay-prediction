@@ -1,0 +1,2 @@
+rmse_min_block_1,rmse_min_block_2,rmse_min_block_3,rmse_min_block_4,mean_of_four_blocks,figure_in_group_report,mean_over_random_row_orders,sd_over_random_row_orders,share_of_random_orders_with_a_lower_value,repeated_5_fold_rmse_min,official_hidden_test_rmse_min
+2.5292693978296055,2.99626614656071,2.1244361816799047,2.589176290378136,2.559787004112089,2.56,2.764850628639796,0.1756603210455219,0.13,2.789144154750328,2.7927485465835344

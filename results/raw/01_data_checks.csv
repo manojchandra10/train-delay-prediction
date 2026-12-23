@@ -1,0 +1,11 @@
+check,value
+missing values in the leg table,0.0
+training journeys without a Nottingham delay,0.0
+test journeys with a Nottingham delay (labels are hidden),0.0
+journeys whose congestion weekday differs from the timetable weekday,0.0
+journeys whose congestion hour differs from the scheduled Sheffield arrival hour,0.0
+distinct scheduled times from Sheffield to Nottingham (minutes),1.0
+scheduled time from Sheffield to Nottingham (minutes),58.0
+journeys with a missing weekday and hour in the historical table,0.0
+largest error in: Sheffield delay = origin delay + running excess + dwell excess (seconds),0.0
+legs whose running time is negative or above two hours,0.0

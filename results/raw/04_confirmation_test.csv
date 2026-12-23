@@ -1,0 +1,2 @@
+model,reference,mean_difference,ci_low,ci_high,t,p_value,share_of_folds_better
+Blend of four models (final),"R model, hour mean learned inside folds",-523.8076536153112,-1156.2318550282448,108.61654779762239,-1.6644380265213743,0.10240776734350471,0.76

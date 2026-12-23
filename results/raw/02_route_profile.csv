@@ -1,0 +1,19 @@
+group,mean_delay,leg,stop
+Early at Nottingham,42.945525291828794,-1,Leeds (departure)
+Early at Nottingham,-7.913618677042802,0,Wakefield
+Early at Nottingham,50.894163424124514,1,Barnsley
+Early at Nottingham,73.41634241245136,2,Meadowhall
+Early at Nottingham,79.83813229571984,3,Sheffield
+Early at Nottingham,-199.20544747081712,4,Nottingham
+Up to ten minutes late,96.54,-1,Leeds (departure)
+Up to ten minutes late,88.11428571428571,0,Wakefield
+Up to ten minutes late,176.13142857142856,1,Barnsley
+Up to ten minutes late,219.92,2,Meadowhall
+Up to ten minutes late,303.89428571428573,3,Sheffield
+Up to ten minutes late,167.22285714285715,4,Nottingham
+More than ten minutes late,392.03333333333336,-1,Leeds (departure)
+More than ten minutes late,508.7,0,Wakefield
+More than ten minutes late,732.5833333333334,1,Barnsley
+More than ten minutes late,916.7166666666667,2,Meadowhall
+More than ten minutes late,1097.2333333333333,3,Sheffield
+More than ten minutes late,1158.05,4,Nottingham

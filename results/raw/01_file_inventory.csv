@@ -1,0 +1,2 @@
+file,bytes,sha256,training_journeys,test_journeys,legs,historical_rows
+trainsData.RData,204263,57242f226f06d5ae3037ce1dce22e3c0de92d2fdbbe64beeb2265c3b62ee5624,1859,465,9393,126

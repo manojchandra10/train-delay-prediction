@@ -1,0 +1,10 @@
+# Versions the results in this repository were produced with (Python 3.13).
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+rdata==1.1.0
+pytest==9.1.1

@@ -1,0 +1,7 @@
+# The challenge file and the group's saved submissions stay local.
+data/raw/*.RData
+data/raw/group_submissions/
+data/processed/
+__pycache__/
+*.pyc
+.pytest_cache/

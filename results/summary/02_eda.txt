@@ -1,0 +1,87 @@
+==============================================================================
+STAGE 2. EXPLORATORY ANALYSIS
+==============================================================================
+
+Nottingham delay and change after Sheffield, by band of Sheffield delay (seconds)
+                n  mean_shef  mean_nott  median_nott  mean_increment  sd_increment
+band                                                                              
+(-300, -100]   82  -151.1000  -272.3000    -303.5000       -121.1000      116.6000
+(-100, -50]    78   -68.6000  -190.0000    -244.0000       -121.4000      230.1000
+(-50, 0]      220   -21.8000  -218.5000    -247.5000       -196.7000      121.9000
+(0, 50]       299    26.5000  -168.5000    -200.0000       -195.0000      167.4000
+(50, 100]     241    75.2000  -165.6000    -197.0000       -240.8000      144.3000
+(100, 150]    211   125.6000  -135.3000    -168.0000       -261.0000      192.6000
+(150, 200]    191   173.4000  -105.3000    -129.0000       -278.7000      168.2000
+(200, 300]    228   246.3000   -63.2000     -90.0000       -309.5000      158.1000
+(300, 400]    117   344.8000    34.2000      31.0000       -310.6000      195.8000
+(400, 600]    102   472.2000   183.4000     152.0000       -288.9000      203.0000
+(600, 900]     49   745.9000   466.6000     437.0000       -279.3000      270.1000
+(900, 1500]    29 1,186.9000   993.2000   1,014.0000       -193.7000      240.7000
+(1500, 4000]   12 2,052.2000 1,792.9000   1,497.0000       -259.3000      214.7000
+
+By hour (means in seconds)
+      journeys  Sheffield delay  Nottingham delay  change after Sheffield
+hour                                                                     
+7          103         -86.8000         -215.1000               -128.4000
+8          116         229.1000            4.1000               -225.0000
+9          119         146.3000         -111.0000               -257.3000
+10         139         144.7000         -126.5000               -271.2000
+11         140         137.3000         -138.3000               -275.6000
+12         149         191.1000          -47.2000               -238.3000
+13         130         154.4000          -63.5000               -217.9000
+14         145         164.4000         -136.3000               -300.7000
+15         138         142.2000          -99.9000               -242.1000
+16         139         137.4000         -107.6000               -245.0000
+17         144         198.3000           38.8000               -159.4000
+18         137         193.0000          -65.1000               -258.1000
+19         122         275.2000           11.1000               -264.1000
+20         138         212.6000          -37.0000               -249.6000
+
+By weekday (means in seconds)
+           journeys  Sheffield delay  Nottingham delay  change after Sheffield
+day                                                                           
+Monday          289         153.4000          -96.2000               -249.6000
+Tuesday         281         144.8000          -85.0000               -229.8000
+Wednesday       305         167.3000          -79.6000               -246.9000
+Thursday        298         128.3000         -101.8000               -230.1000
+Friday          274         163.7000          -74.1000               -237.9000
+Saturday        226         216.0000          -23.3000               -239.3000
+Sunday          186         190.5000          -58.2000               -248.7000
+
+Share of variance explained by hour and by weekday (one-way analysis of variance)
+                                                      grouping      target  share_of_variance  p_value
+0                                                         hour  nott_delay             0.0443   0.0000
+1                                                         hour   increment             0.0548   0.0000
+2                                                         hour  shef_delay             0.0679   0.0000
+3                                                          day  nott_delay             0.0059   0.0893
+4                                                          day   increment             0.0019   0.7400
+5                                                          day  shef_delay             0.0089   0.0107
+6               weekday and hour together (94 cells with data)   increment             0.1119   0.0000
+7   expected for the cells if only the hour mattered (formula)   increment             0.0958      NaN
+8               mean over 2000 shuffles of weekday within hour   increment             0.0959      NaN
+9                              cells beyond hour alone, F test   increment             0.0570   0.0102
+10                   cells beyond hour alone, permutation test   increment             0.0570   0.0125
+
+Mean delay along the standard route by outcome (seconds)
+stop                        Leeds (departure)  Wakefield  Barnsley  Meadowhall  Sheffield  Nottingham
+group                                                                                                
+Early at Nottingham                   43.0000    -8.0000   51.0000     73.0000    80.0000   -199.0000
+Up to ten minutes late                97.0000    88.0000  176.0000    220.0000   304.0000    167.0000
+More than ten minutes late           392.0000   509.0000  733.0000    917.0000 1,097.0000  1,158.0000
+
+Congestion at the time of travel against the historical level for the same weekday and hour
+              variable  mean_current  mean_historical  corr_current_with_historical  corr_deviation_with_increment  corr_current_with_increment
+0         leeds_trains       37.3080          36.9270                        0.9220                        -0.0080                      -0.0220
+1       leeds_av_delay        0.5010           0.5020                        0.4000                         0.0750                       0.0380
+2     sheffield_trains       21.3740          21.0480                        0.8520                         0.0030                      -0.0410
+3   sheffield_av_delay        0.6260           0.6440                        0.3650                         0.0550                       0.0250
+4    nottingham_trains       12.5460          12.3990                        0.9530                        -0.0140                      -0.0120
+5  nottingham_av_delay        0.0800           0.0820                        0.2920                         0.0240                       0.0020
+
+How much of the variance of the increment comes from a few journeys
+                                                              0
+journeys                                             1,859.0000
+variance_of_increment                               32,587.0706
+share_of_variance_from_top_1_percent                     0.3273
+share_of_variance_from_top_5_percent                     0.5367
+journeys_losing_more_than_5_minutes_after_sheffield     23.0000

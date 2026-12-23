@@ -1,0 +1,73 @@
+==============================================================================
+STAGE 1. LOAD AND CHECK
+==============================================================================
+
+File
+                                  0
+file               trainsData.RData
+bytes                        204263
+training_journeys              1859
+test_journeys                   465
+legs                           9393
+historical_rows                 126
+
+Legs per journey
+                 training  test
+legs_in_journey                
+2                       6     1
+3                      33     4
+4                    1703   429
+5                     117    31
+
+Route variants
+split                                        test  train
+route                                                   
+LEEDS>WKFLDKG>BNSLY>MEADWHL>SHEFFLD           426   1695
+LEEDS>NORMNTN>WKFLDKG>BNSLY>MEADWHL>SHEFFLD    31    117
+LEEDS>WKFLDKG>MEADWHL>SHEFFLD                   3     24
+LEEDS>WKFLDKG>WKFLDWG>MEADWHL>SHEFFLD           2      7
+LEEDS>WKFLDKG>SHEFFLD                           1      6
+LEEDS>BNSLY>MEADWHL>SHEFFLD                     0      5
+LEEDS>WKFLDKG>BNSLY>SHEFFLD                     1      2
+LEEDS>NORMNTN>WKFLDKG>MEADWHL>SHEFFLD           0      1
+LEEDS>NORMNTN>WKFLDKG>SHEFFLD                   0      1
+LEEDS>WKFLDWG>MEADWHL>SHEFFLD                   0      1
+LEEDS>NORMNTN>BNSLY>MEADWHL>SHEFFLD             1      0
+
+Data checks
+                                                                                        check   value
+0                                                             missing values in the leg table  0.0000
+1                                                training journeys without a Nottingham delay  0.0000
+2                                   test journeys with a Nottingham delay (labels are hidden)  0.0000
+3                        journeys whose congestion weekday differs from the timetable weekday  0.0000
+4            journeys whose congestion hour differs from the scheduled Sheffield arrival hour  0.0000
+5                             distinct scheduled times from Sheffield to Nottingham (minutes)  1.0000
+6                                       scheduled time from Sheffield to Nottingham (minutes) 58.0000
+7                            journeys with a missing weekday and hour in the historical table  0.0000
+8  largest error in: Sheffield delay = origin delay + running excess + dwell excess (seconds)  0.0000
+9                                      legs whose running time is negative or above two hours  0.0000
+
+Delays in the training journeys (seconds). Increment = Nottingham delay minus Sheffield delay
+                count      mean      std         min        1%        5%       25%       50%       75%      95%        99%        max  skewness
+shef_delay 1,859.0000  163.2087 275.2822   -249.0000 -175.8400  -89.1000   15.5000  104.0000  225.0000 580.8000 1,297.6000 3,651.0000    4.2195
+nott_delay 1,859.0000  -76.7601 306.3838   -442.0000 -369.0000 -333.0000 -251.0000 -156.0000  -13.0000 427.5000 1,260.7400 3,419.0000    3.7535
+increment  1,859.0000 -239.9688 180.5675 -1,041.0000 -550.8400 -466.1000 -344.5000 -260.0000 -164.5000  49.1000   384.3400 1,679.0000    2.5305
+
+Relations
+                                                 0
+corr(Nottingham delay, Sheffield delay)     0.8124
+corr(increment, Sheffield delay)           -0.1460
+share of trains early at Nottingham         0.7617
+share of trains late at Sheffield           0.7956
+share above ten minutes late at Nottingham  0.0334
+
+Test of whether each list is in time order
+list                                               training     test
+journeys                                         1,859.0000 465.0000
+neighbours on the same weekday                       0.1464   0.6530
+of those, later train listed after earlier train     0.4926   0.9967
+weekday steps of exactly one day                     0.1690   0.8820
+lag-1 correlation of hour                           -0.0013   0.0641
+permutation p (hour)                                 0.9480   0.1525
+lag-1 correlation of Sheffield delay                -0.0158   0.0505
+permutation p (Sheffield delay)                      0.4765   0.2610

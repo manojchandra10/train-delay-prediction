@@ -1,0 +1,3 @@
+settings,times_chosen,share
+"depth 3, Huber loss",40,0.8
+"depth 3, stronger L2 penalty",10,0.2

@@ -1,0 +1,901 @@
+model,repeat,fold,n_train,n_test,mse,mae
+"R model, hour mean learned inside folds",0,0,1487,372,23785.339510292095,104.95910087708504
+"R model, hour mean learned inside folds",0,1,1487,372,26330.826485487803,115.56618495654034
+"R model, hour mean learned inside folds",0,2,1487,372,42930.882983026735,118.27457529498685
+"R model, hour mean learned inside folds",0,3,1487,372,21205.729182223098,105.14189038930401
+"R model, hour mean learned inside folds",0,4,1488,371,26520.679945153206,104.89218560190535
+"R model, hour mean learned inside folds",1,0,1487,372,24447.84942626752,105.76911618632656
+"R model, hour mean learned inside folds",1,1,1487,372,30207.964910678136,114.86467311202838
+"R model, hour mean learned inside folds",1,2,1487,372,23400.9712553394,106.93241780291322
+"R model, hour mean learned inside folds",1,3,1487,372,25352.2401754955,109.06252567229733
+"R model, hour mean learned inside folds",1,4,1488,371,36747.21005612717,112.33446703140305
+"R model, hour mean learned inside folds",2,0,1487,372,26624.777529219977,116.08638579358336
+"R model, hour mean learned inside folds",2,1,1487,372,24369.111555461783,107.39482819649481
+"R model, hour mean learned inside folds",2,2,1487,372,20501.194186270557,103.86753180206463
+"R model, hour mean learned inside folds",2,3,1487,372,27620.359252085946,107.62674614402556
+"R model, hour mean learned inside folds",2,4,1488,371,39973.89187697758,111.07184872794345
+"R model, hour mean learned inside folds",3,0,1487,372,27620.101957711977,103.94505019341746
+"R model, hour mean learned inside folds",3,1,1487,372,20825.401087977036,102.07269798555681
+"R model, hour mean learned inside folds",3,2,1487,372,40039.31693239363,116.47647554643693
+"R model, hour mean learned inside folds",3,3,1487,372,28928.12839987978,116.52082769332394
+"R model, hour mean learned inside folds",3,4,1488,371,23817.168108590373,111.92280765749373
+"R model, hour mean learned inside folds",4,0,1487,372,31756.43601146918,115.44088973793932
+"R model, hour mean learned inside folds",4,1,1487,372,38737.516870082916,116.3215703810415
+"R model, hour mean learned inside folds",4,2,1487,372,18271.400416657998,103.89649476799913
+"R model, hour mean learned inside folds",4,3,1487,372,34342.81402891065,113.3506379794049
+"R model, hour mean learned inside folds",4,4,1488,371,18422.361588063606,101.96255406279448
+"R model, hour mean learned inside folds",5,0,1487,372,26375.43721385613,112.82028710970314
+"R model, hour mean learned inside folds",5,1,1487,372,17275.512958076182,101.30419518357964
+"R model, hour mean learned inside folds",5,2,1487,372,19174.722802805154,100.49239804795994
+"R model, hour mean learned inside folds",5,3,1487,372,43839.51345028203,120.72220698736047
+"R model, hour mean learned inside folds",5,4,1488,371,33509.19010942148,112.13282085943094
+"R model, hour mean learned inside folds",6,0,1487,372,23540.762121161497,108.86568420933139
+"R model, hour mean learned inside folds",6,1,1487,372,26368.197845148105,111.21209045635757
+"R model, hour mean learned inside folds",6,2,1487,372,28134.21398205108,112.16854075462588
+"R model, hour mean learned inside folds",6,3,1487,372,27611.902067663836,106.83171187164963
+"R model, hour mean learned inside folds",6,4,1488,371,34869.2893411687,110.38937682282892
+"R model, hour mean learned inside folds",7,0,1487,372,29915.277269287824,106.52117563063099
+"R model, hour mean learned inside folds",7,1,1487,372,27730.18330629227,108.54193087547056
+"R model, hour mean learned inside folds",7,2,1487,372,21180.219164986414,103.29943764337929
+"R model, hour mean learned inside folds",7,3,1487,372,28389.04229540144,109.07793811572495
+"R model, hour mean learned inside folds",7,4,1488,371,32539.894907132224,119.60018231990846
+"R model, hour mean learned inside folds",8,0,1487,372,28182.05907451361,108.86417265348537
+"R model, hour mean learned inside folds",8,1,1487,372,27775.296580911978,109.85936754493304
+"R model, hour mean learned inside folds",8,2,1487,372,21657.117872600942,100.32788385370726
+"R model, hour mean learned inside folds",8,3,1487,372,35844.195269637334,114.53900190066265
+"R model, hour mean learned inside folds",8,4,1488,371,26631.709765943404,115.07353487297532
+"R model, hour mean learned inside folds",9,0,1487,372,19821.521439899516,101.71752892771075
+"R model, hour mean learned inside folds",9,1,1487,372,22650.70512747279,104.62380247987727
+"R model, hour mean learned inside folds",9,2,1487,372,25817.690088729665,110.27477666126785
+"R model, hour mean learned inside folds",9,3,1487,372,35408.058190171854,114.6001887372745
+"R model, hour mean learned inside folds",9,4,1488,371,37270.454366612714,118.67970376130384
+R model without row-order features,0,0,1487,372,23630.246020153936,105.05519871557912
+R model without row-order features,0,1,1487,372,25635.36100041894,113.36413151730773
+R model without row-order features,0,2,1487,372,42858.813155341304,118.41907979596046
+R model without row-order features,0,3,1487,372,21297.245011960546,105.55455496490643
+R model without row-order features,0,4,1488,371,26628.360110818718,104.51401632879622
+R model without row-order features,1,0,1487,372,24405.31397301009,105.19872553245996
+R model without row-order features,1,1,1487,372,30224.555384641153,114.25693893432617
+R model without row-order features,1,2,1487,372,23058.86694060685,106.18870239873087
+R model without row-order features,1,3,1487,372,25488.334523699406,110.08179767413806
+R model without row-order features,1,4,1488,371,36152.96920218615,110.71482688204618
+R model without row-order features,2,0,1487,372,26321.34065755167,115.35292860256729
+R model without row-order features,2,1,1487,372,23920.156309693542,107.14068537373697
+R model without row-order features,2,2,1487,372,20703.460771141414,104.35763102193033
+R model without row-order features,2,3,1487,372,27514.432818192854,106.39614531814411
+R model without row-order features,2,4,1488,371,39834.86072069283,110.96637189099089
+R model without row-order features,3,0,1487,372,27412.07711809577,103.69595404722358
+R model without row-order features,3,1,1487,372,20406.687907635667,99.99330116856483
+R model without row-order features,3,2,1487,372,40199.55840912693,116.88770843321278
+R model without row-order features,3,3,1487,372,28581.20332718938,116.42633598081527
+R model without row-order features,3,4,1488,371,23101.975738580335,109.67141445499225
+R model without row-order features,4,0,1487,372,31445.399816887464,113.69394434395657
+R model without row-order features,4,1,1487,372,39019.59958943979,116.70038724201981
+R model without row-order features,4,2,1487,372,18426.442029704318,104.4904128181678
+R model without row-order features,4,3,1487,372,34592.29602287546,113.74840275446574
+R model without row-order features,4,4,1488,371,17811.586884268905,100.51369583253269
+R model without row-order features,5,0,1487,372,26216.14067588297,112.50201287368934
+R model without row-order features,5,1,1487,372,17357.238434214283,101.409996837698
+R model without row-order features,5,2,1487,372,19312.937211118428,100.53519076173023
+R model without row-order features,5,3,1487,372,44435.60257394491,121.48825417795489
+R model without row-order features,5,4,1488,371,32937.78050421504,110.86620620768667
+R model without row-order features,6,0,1487,372,23542.762739250273,108.78555009698356
+R model without row-order features,6,1,1487,372,26389.86788761854,110.78755488959692
+R model without row-order features,6,2,1487,372,27961.993160674378,111.9727711216096
+R model without row-order features,6,3,1487,372,27389.388132946435,105.99606642287264
+R model without row-order features,6,4,1488,371,34945.064307047505,109.90642335794043
+R model without row-order features,7,0,1487,372,29828.766641980277,105.1739403278597
+R model without row-order features,7,1,1487,372,27068.617417209432,107.74286730956005
+R model without row-order features,7,2,1487,372,20846.434365829497,102.46166430237473
+R model without row-order features,7,3,1487,372,28306.487293287155,108.64750472448205
+R model without row-order features,7,4,1488,371,32546.76914770854,120.03747985305169
+R model without row-order features,8,0,1487,372,28163.07871743394,108.93703833959435
+R model without row-order features,8,1,1487,372,27311.215338654267,108.57833470580398
+R model without row-order features,8,2,1487,372,21202.072213320578,99.77228638625914
+R model without row-order features,8,3,1487,372,36203.108529025136,115.01331769266436
+R model without row-order features,8,4,1488,371,26400.995013876483,114.64519864722403
+R model without row-order features,9,0,1487,372,19712.77414931024,101.1841496498354
+R model without row-order features,9,1,1487,372,22145.50556987733,103.20411396667521
+R model without row-order features,9,2,1487,372,25516.118912856917,109.4533169602835
+R model without row-order features,9,3,1487,372,35039.732392962615,114.09164125175886
+R model without row-order features,9,4,1488,371,37108.780147713,118.25562678578729
+"Rebuilt features, XGBoost with R settings",0,0,1487,372,23092.515641822494,105.76005094794817
+"Rebuilt features, XGBoost with R settings",0,1,1487,372,27350.8610660185,118.32163273390903
+"Rebuilt features, XGBoost with R settings",0,2,1487,372,43783.70336666585,119.68135329215757
+"Rebuilt features, XGBoost with R settings",0,3,1487,372,21237.70622331382,105.05316308493255
+"Rebuilt features, XGBoost with R settings",0,4,1488,371,27294.23754443519,104.76465733160549
+"Rebuilt features, XGBoost with R settings",1,0,1487,372,25124.144873552894,108.09311586297969
+"Rebuilt features, XGBoost with R settings",1,1,1487,372,30368.144499830873,114.92246502701954
+"Rebuilt features, XGBoost with R settings",1,2,1487,372,23137.028697999158,106.82623808871034
+"Rebuilt features, XGBoost with R settings",1,3,1487,372,26014.84133969648,110.20423432832123
+"Rebuilt features, XGBoost with R settings",1,4,1488,371,36845.744242849774,110.04348542041213
+"Rebuilt features, XGBoost with R settings",2,0,1487,372,26846.85245120507,114.46650915248419
+"Rebuilt features, XGBoost with R settings",2,1,1487,372,24002.184949093054,104.99013404436009
+"Rebuilt features, XGBoost with R settings",2,2,1487,372,21356.357203857104,105.72796649830316
+"Rebuilt features, XGBoost with R settings",2,3,1487,372,28553.59908337762,111.75824952894642
+"Rebuilt features, XGBoost with R settings",2,4,1488,371,40727.73085418688,113.0908006117993
+"Rebuilt features, XGBoost with R settings",3,0,1487,372,27468.900746171286,101.61306210999848
+"Rebuilt features, XGBoost with R settings",3,1,1487,372,21818.88987303512,104.97211046116327
+"Rebuilt features, XGBoost with R settings",3,2,1487,372,40717.92075969554,117.3688185702088
+"Rebuilt features, XGBoost with R settings",3,3,1487,372,28933.65141697429,118.13444988701933
+"Rebuilt features, XGBoost with R settings",3,4,1488,371,23062.674766735126,108.5005050926517
+"Rebuilt features, XGBoost with R settings",4,0,1487,372,32401.173313183248,117.44154116927936
+"Rebuilt features, XGBoost with R settings",4,1,1487,372,38701.09644339877,115.8727017730795
+"Rebuilt features, XGBoost with R settings",4,2,1487,372,18107.061468013708,103.32100070420132
+"Rebuilt features, XGBoost with R settings",4,3,1487,372,35638.978411451986,114.65264314220798
+"Rebuilt features, XGBoost with R settings",4,4,1488,371,18497.46458488322,101.65231591607683
+"Rebuilt features, XGBoost with R settings",5,0,1487,372,25870.467242031234,111.34162534693236
+"Rebuilt features, XGBoost with R settings",5,1,1487,372,18598.277970979623,104.9586927096049
+"Rebuilt features, XGBoost with R settings",5,2,1487,372,18931.055768579285,100.35144938961152
+"Rebuilt features, XGBoost with R settings",5,3,1487,372,44901.60347326227,119.35014104330412
+"Rebuilt features, XGBoost with R settings",5,4,1488,371,33167.746824669615,112.20515275579899
+"Rebuilt features, XGBoost with R settings",6,0,1487,372,24170.5449033257,111.25975109941216
+"Rebuilt features, XGBoost with R settings",6,1,1487,372,25333.202764840247,108.59681073311836
+"Rebuilt features, XGBoost with R settings",6,2,1487,372,28578.36778160119,112.06547622270482
+"Rebuilt features, XGBoost with R settings",6,3,1487,372,28840.225218851276,109.21474964387956
+"Rebuilt features, XGBoost with R settings",6,4,1488,371,35237.83963880172,111.02248900791385
+"Rebuilt features, XGBoost with R settings",7,0,1487,372,29500.949177346574,104.37398764394945
+"Rebuilt features, XGBoost with R settings",7,1,1487,372,28393.925422652155,110.73122857975703
+"Rebuilt features, XGBoost with R settings",7,2,1487,372,21059.845671221265,103.92052305898359
+"Rebuilt features, XGBoost with R settings",7,3,1487,372,29352.17078619972,108.57721829158004
+"Rebuilt features, XGBoost with R settings",7,4,1488,371,33427.668178426684,121.72512830749676
+"Rebuilt features, XGBoost with R settings",8,0,1487,372,28965.02771370054,109.64052780725623
+"Rebuilt features, XGBoost with R settings",8,1,1487,372,27381.77905527529,107.63149817271899
+"Rebuilt features, XGBoost with R settings",8,2,1487,372,22095.3586714652,101.05999498918493
+"Rebuilt features, XGBoost with R settings",8,3,1487,372,36887.21824815354,116.0636183164453
+"Rebuilt features, XGBoost with R settings",8,4,1488,371,26415.456579360347,114.82019128311033
+"Rebuilt features, XGBoost with R settings",9,0,1487,372,20070.448714407245,104.05732611943317
+"Rebuilt features, XGBoost with R settings",9,1,1487,372,23474.451355743644,107.7913429096181
+"Rebuilt features, XGBoost with R settings",9,2,1487,372,26244.25434992651,111.06648586385994
+"Rebuilt features, XGBoost with R settings",9,3,1487,372,34699.606413120935,112.61723404545938
+"Rebuilt features, XGBoost with R settings",9,4,1488,371,37697.76660609245,118.72781424252491
+"Rebuilt features, XGBoost with Huber loss",0,0,1487,372,22415.249844284444,100.78043234220115
+"Rebuilt features, XGBoost with Huber loss",0,1,1487,372,26723.631734628892,115.14533781236217
+"Rebuilt features, XGBoost with Huber loss",0,2,1487,372,43595.44257997661,117.91097755842311
+"Rebuilt features, XGBoost with Huber loss",0,3,1487,372,20239.08324519696,100.17008928073349
+"Rebuilt features, XGBoost with Huber loss",0,4,1488,371,27175.802171364325,102.2563648480932
+"Rebuilt features, XGBoost with Huber loss",1,0,1487,372,24873.933065131918,105.09025216871693
+"Rebuilt features, XGBoost with Huber loss",1,1,1487,372,29678.250127846597,111.54032534937704
+"Rebuilt features, XGBoost with Huber loss",1,2,1487,372,22391.64057024788,102.53125510677215
+"Rebuilt features, XGBoost with Huber loss",1,3,1487,372,25655.54140532244,106.63829534797259
+"Rebuilt features, XGBoost with Huber loss",1,4,1488,371,36602.86982360499,107.94670524494346
+"Rebuilt features, XGBoost with Huber loss",2,0,1487,372,26462.89294258573,112.27945276485977
+"Rebuilt features, XGBoost with Huber loss",2,1,1487,372,23521.266976675586,102.73693490797474
+"Rebuilt features, XGBoost with Huber loss",2,2,1487,372,20811.907571558113,102.29424726834861
+"Rebuilt features, XGBoost with Huber loss",2,3,1487,372,27671.22709358683,106.0580564929593
+"Rebuilt features, XGBoost with Huber loss",2,4,1488,371,40583.03824262953,110.17602722085711
+"Rebuilt features, XGBoost with Huber loss",3,0,1487,372,26938.93848054075,98.24150060838268
+"Rebuilt features, XGBoost with Huber loss",3,1,1487,372,21279.05354795377,101.74975188060473
+"Rebuilt features, XGBoost with Huber loss",3,2,1487,372,40525.837316225174,113.68127041478311
+"Rebuilt features, XGBoost with Huber loss",3,3,1487,372,28324.805690598398,114.72917958741547
+"Rebuilt features, XGBoost with Huber loss",3,4,1488,371,22448.68433978268,105.59095795006765
+"Rebuilt features, XGBoost with Huber loss",4,0,1487,372,31851.816531032182,113.81614186686855
+"Rebuilt features, XGBoost with Huber loss",4,1,1487,372,38092.66074571512,111.09422595526583
+"Rebuilt features, XGBoost with Huber loss",4,2,1487,372,16993.013239378433,99.60324413032941
+"Rebuilt features, XGBoost with Huber loss",4,3,1487,372,35149.02486935193,112.1458196537469
+"Rebuilt features, XGBoost with Huber loss",4,4,1488,371,17544.110238200446,97.19048138641604
+"Rebuilt features, XGBoost with Huber loss",5,0,1487,372,26520.44796154619,110.97154423498338
+"Rebuilt features, XGBoost with Huber loss",5,1,1487,372,17537.907701149943,100.30633653620238
+"Rebuilt features, XGBoost with Huber loss",5,2,1487,372,18227.83926794026,97.05282164645452
+"Rebuilt features, XGBoost with Huber loss",5,3,1487,372,44950.1370022895,117.40785352645382
+"Rebuilt features, XGBoost with Huber loss",5,4,1488,371,32868.40109315562,108.67893591209885
+"Rebuilt features, XGBoost with Huber loss",6,0,1487,372,23395.794527770526,107.3156582514445
+"Rebuilt features, XGBoost with Huber loss",6,1,1487,372,25151.47251874595,106.17154400323027
+"Rebuilt features, XGBoost with Huber loss",6,2,1487,372,28268.184957974147,108.9822526336998
+"Rebuilt features, XGBoost with Huber loss",6,3,1487,372,27802.052518369852,104.40876306513304
+"Rebuilt features, XGBoost with Huber loss",6,4,1488,371,35319.307377464705,109.49184902016364
+"Rebuilt features, XGBoost with Huber loss",7,0,1487,372,29024.604801805475,100.6933523403701
+"Rebuilt features, XGBoost with Huber loss",7,1,1487,372,27977.951823508898,108.89817689054756
+"Rebuilt features, XGBoost with Huber loss",7,2,1487,372,20635.749956666514,100.46301298244025
+"Rebuilt features, XGBoost with Huber loss",7,3,1487,372,29396.26212987553,107.39357028468963
+"Rebuilt features, XGBoost with Huber loss",7,4,1488,371,32744.484281477336,118.10803070479648
+"Rebuilt features, XGBoost with Huber loss",8,0,1487,372,28485.44184859815,107.44905303626932
+"Rebuilt features, XGBoost with Huber loss",8,1,1487,372,27349.544139195943,105.8014718947872
+"Rebuilt features, XGBoost with Huber loss",8,2,1487,372,21005.21187734182,96.12895219877203
+"Rebuilt features, XGBoost with Huber loss",8,3,1487,372,36954.62581590075,114.662415166055
+"Rebuilt features, XGBoost with Huber loss",8,4,1488,371,25624.10421265234,110.12321276806114
+"Rebuilt features, XGBoost with Huber loss",9,0,1487,372,19703.43461331206,100.81930263068087
+"Rebuilt features, XGBoost with Huber loss",9,1,1487,372,23283.495943798527,104.90722535246162
+"Rebuilt features, XGBoost with Huber loss",9,2,1487,372,25132.442255513888,106.70496175622428
+"Rebuilt features, XGBoost with Huber loss",9,3,1487,372,34502.60986637034,109.34496137147309
+"Rebuilt features, XGBoost with Huber loss",9,4,1488,371,37713.08760338837,116.43830300791244
+"Rebuilt features, random forest",0,0,1487,372,23864.23006717306,109.43636697095468
+"Rebuilt features, random forest",0,1,1487,372,27049.57603724117,119.18282515109988
+"Rebuilt features, random forest",0,2,1487,372,43974.63579787399,120.39541318814014
+"Rebuilt features, random forest",0,3,1487,372,20618.03751419664,104.24402616571922
+"Rebuilt features, random forest",0,4,1488,371,26787.802469250288,104.14317784488648
+"Rebuilt features, random forest",1,0,1487,372,24803.636805429043,108.05020115635647
+"Rebuilt features, random forest",1,1,1487,372,30068.134943417663,114.863670373564
+"Rebuilt features, random forest",1,2,1487,372,23250.98728506184,107.56363828619507
+"Rebuilt features, random forest",1,3,1487,372,25774.322597872222,110.87601252165284
+"Rebuilt features, random forest",1,4,1488,371,37367.490793969904,112.56693688182284
+"Rebuilt features, random forest",2,0,1487,372,26759.600878765497,115.98081915201512
+"Rebuilt features, random forest",2,1,1487,372,23233.200069903905,104.99576339087814
+"Rebuilt features, random forest",2,2,1487,372,21048.661117628588,106.14441742678005
+"Rebuilt features, random forest",2,3,1487,372,28600.192933686758,112.85902831399923
+"Rebuilt features, random forest",2,4,1488,371,41462.80086546519,115.66832052998795
+"Rebuilt features, random forest",3,0,1487,372,27460.86826557928,101.97083317639606
+"Rebuilt features, random forest",3,1,1487,372,21245.92643656817,103.24393346840189
+"Rebuilt features, random forest",3,2,1487,372,40670.61833765071,118.31545993962288
+"Rebuilt features, random forest",3,3,1487,372,28772.02549534078,119.47952394398244
+"Rebuilt features, random forest",3,4,1488,371,22639.309055613936,107.45097248834486
+"Rebuilt features, random forest",4,0,1487,372,31801.463296496026,116.98321120335977
+"Rebuilt features, random forest",4,1,1487,372,38795.07698578973,116.79125149245432
+"Rebuilt features, random forest",4,2,1487,372,17503.006842024985,102.7536501255671
+"Rebuilt features, random forest",4,3,1487,372,35269.932202334756,115.62483398554104
+"Rebuilt features, random forest",4,4,1488,371,18202.389078659406,101.69032386937094
+"Rebuilt features, random forest",5,0,1487,372,26843.14017146477,113.70498809818405
+"Rebuilt features, random forest",5,1,1487,372,18165.668254663273,104.01872229818264
+"Rebuilt features, random forest",5,2,1487,372,19287.959576195695,102.03284220379952
+"Rebuilt features, random forest",5,3,1487,372,45232.97442693048,120.4603210155967
+"Rebuilt features, random forest",5,4,1488,371,33143.58463027082,111.98924638476493
+"Rebuilt features, random forest",6,0,1487,372,23597.461031124178,110.98827648344388
+"Rebuilt features, random forest",6,1,1487,372,25132.053727243438,109.39836354322533
+"Rebuilt features, random forest",6,2,1487,372,28586.51774636297,113.62738388741118
+"Rebuilt features, random forest",6,3,1487,372,28670.551516566757,109.43366055153436
+"Rebuilt features, random forest",6,4,1488,371,36255.642160183204,113.81646363662624
+"Rebuilt features, random forest",7,0,1487,372,29623.683094107688,105.50877972559803
+"Rebuilt features, random forest",7,1,1487,372,27915.917243996275,110.16579544028079
+"Rebuilt features, random forest",7,2,1487,372,21605.831999145874,105.54353959964416
+"Rebuilt features, random forest",7,3,1487,372,29672.737370885097,110.17770673649565
+"Rebuilt features, random forest",7,4,1488,371,32462.066776030126,120.74416825746923
+"Rebuilt features, random forest",8,0,1487,372,28472.70658367949,109.8796495834443
+"Rebuilt features, random forest",8,1,1487,372,27480.529628824585,107.53768254507456
+"Rebuilt features, random forest",8,2,1487,372,21970.603237409534,101.68277843234318
+"Rebuilt features, random forest",8,3,1487,372,36937.24437133394,116.93769747294003
+"Rebuilt features, random forest",8,4,1488,371,26792.135125831308,116.62284530474766
+"Rebuilt features, random forest",9,0,1487,372,20151.409686080642,105.57862761536464
+"Rebuilt features, random forest",9,1,1487,372,23341.84952756747,107.3027431576984
+"Rebuilt features, random forest",9,2,1487,372,25642.759324625436,110.41816286032032
+"Rebuilt features, random forest",9,3,1487,372,34533.04593091491,112.06535798925097
+"Rebuilt features, random forest",9,4,1488,371,38357.259072377296,121.84762681342714
+"Rebuilt features, ridge regression",0,0,1487,372,25114.86400647867,109.31055827018976
+"Rebuilt features, ridge regression",0,1,1487,372,28914.9845679583,122.31308510329232
+"Rebuilt features, ridge regression",0,2,1487,372,45050.39248125006,122.99685539016086
+"Rebuilt features, ridge regression",0,3,1487,372,28167.737817634094,116.10568419678289
+"Rebuilt features, ridge regression",0,4,1488,371,28608.39566918365,109.19002814811843
+"Rebuilt features, ridge regression",1,0,1487,372,25754.43534266635,110.40575378256595
+"Rebuilt features, ridge regression",1,1,1487,372,32434.344222310243,118.6764655544811
+"Rebuilt features, ridge regression",1,2,1487,372,25205.738789437826,112.04515818774875
+"Rebuilt features, ridge regression",1,3,1487,372,26916.781175252072,112.48096562129804
+"Rebuilt features, ridge regression",1,4,1488,371,40990.619906244436,120.99366674881118
+"Rebuilt features, ridge regression",2,0,1487,372,29022.378475033172,120.50552844458882
+"Rebuilt features, ridge regression",2,1,1487,372,24850.486078669062,107.27847111435625
+"Rebuilt features, ridge regression",2,2,1487,372,24334.211206917917,113.60431877016292
+"Rebuilt features, ridge regression",2,3,1487,372,31813.102377863685,118.20142154123964
+"Rebuilt features, ridge regression",2,4,1488,371,42742.22082223992,117.65437472680345
+"Rebuilt features, ridge regression",3,0,1487,372,29135.580881365386,105.52548422809075
+"Rebuilt features, ridge regression",3,1,1487,372,25498.427503623057,112.92789030883345
+"Rebuilt features, ridge regression",3,2,1487,372,42106.55304158453,122.22050547579326
+"Rebuilt features, ridge regression",3,3,1487,372,30601.99575343067,120.66026739632706
+"Rebuilt features, ridge regression",3,4,1488,371,25830.33644795312,115.70659167673007
+"Rebuilt features, ridge regression",4,0,1487,372,36033.53402711767,126.11086712654595
+"Rebuilt features, ridge regression",4,1,1487,372,41372.83765342884,121.25830341584366
+"Rebuilt features, ridge regression",4,2,1487,372,19255.375935321896,106.8232263318346
+"Rebuilt features, ridge regression",4,3,1487,372,36530.76483634936,117.06902820587058
+"Rebuilt features, ridge regression",4,4,1488,371,19729.473589493573,104.43264824233319
+"Rebuilt features, ridge regression",5,0,1487,372,27992.237416012813,116.72246199748226
+"Rebuilt features, ridge regression",5,1,1487,372,24389.44829199321,113.45601310763656
+"Rebuilt features, ridge regression",5,2,1487,372,19542.372433274548,103.3783740751301
+"Rebuilt features, ridge regression",5,3,1487,372,47905.84212373737,125.91539492012198
+"Rebuilt features, ridge regression",5,4,1488,371,35047.51307403344,118.73126613798925
+"Rebuilt features, ridge regression",6,0,1487,372,25947.12501004243,114.94474260430704
+"Rebuilt features, ridge regression",6,1,1487,372,27943.45276562356,116.84355971471082
+"Rebuilt features, ridge regression",6,2,1487,372,30490.626631887753,116.5030137819332
+"Rebuilt features, ridge regression",6,3,1487,372,30492.088717768438,110.7010159886336
+"Rebuilt features, ridge regression",6,4,1488,371,37085.885941417364,116.62977930593448
+"Rebuilt features, ridge regression",7,0,1487,372,30888.914286922292,108.47370529148556
+"Rebuilt features, ridge regression",7,1,1487,372,31789.42094209571,119.03126628173152
+"Rebuilt features, ridge regression",7,2,1487,372,22868.019544039493,110.42845222559548
+"Rebuilt features, ridge regression",7,3,1487,372,31687.90266605976,115.00385409392639
+"Rebuilt features, ridge regression",7,4,1488,371,35296.34595201279,123.62050696898238
+"Rebuilt features, ridge regression",8,0,1487,372,31699.652455026873,114.54617464501118
+"Rebuilt features, ridge regression",8,1,1487,372,29705.06776809598,115.54001761907523
+"Rebuilt features, ridge regression",8,2,1487,372,23614.04099740076,105.34590107912143
+"Rebuilt features, ridge regression",8,3,1487,372,38676.03752313016,122.28809172038896
+"Rebuilt features, ridge regression",8,4,1488,371,28843.588246558124,118.64702537528838
+"Rebuilt features, ridge regression",9,0,1487,372,23796.287935562206,112.07756007640278
+"Rebuilt features, ridge regression",9,1,1487,372,24720.273045854847,108.52663538426754
+"Rebuilt features, ridge regression",9,2,1487,372,28551.535490682883,116.28136158886679
+"Rebuilt features, ridge regression",9,3,1487,372,36574.26242906307,114.64145742224382
+"Rebuilt features, ridge regression",9,4,1488,371,38788.40273260241,124.99326430090383
+"Rebuilt features, XGBoost on the Nottingham delay directly",0,0,1487,372,25238.819826880946,108.67688445827012
+"Rebuilt features, XGBoost on the Nottingham delay directly",0,1,1487,372,34180.89930722383,124.56592663545763
+"Rebuilt features, XGBoost on the Nottingham delay directly",0,2,1487,372,45463.1622645456,122.8767058961494
+"Rebuilt features, XGBoost on the Nottingham delay directly",0,3,1487,372,29733.715070651073,109.58421233632872
+"Rebuilt features, XGBoost on the Nottingham delay directly",0,4,1488,371,27792.374305400986,105.85209884829919
+"Rebuilt features, XGBoost on the Nottingham delay directly",1,0,1487,372,31754.424659893408,113.96443643557129
+"Rebuilt features, XGBoost on the Nottingham delay directly",1,1,1487,372,32425.57458508197,119.46289738467945
+"Rebuilt features, XGBoost on the Nottingham delay directly",1,2,1487,372,23420.7577307172,107.8570965696727
+"Rebuilt features, XGBoost on the Nottingham delay directly",1,3,1487,372,29784.854292499764,115.30618447642172
+"Rebuilt features, XGBoost on the Nottingham delay directly",1,4,1488,371,41093.46102460831,114.47645060071406
+"Rebuilt features, XGBoost on the Nottingham delay directly",2,0,1487,372,27860.01953441838,116.61243895393226
+"Rebuilt features, XGBoost on the Nottingham delay directly",2,1,1487,372,30144.220297218602,111.32846408633776
+"Rebuilt features, XGBoost on the Nottingham delay directly",2,2,1487,372,25057.60415626275,111.05653416405443
+"Rebuilt features, XGBoost on the Nottingham delay directly",2,3,1487,372,37944.562929855,117.70867397299698
+"Rebuilt features, XGBoost on the Nottingham delay directly",2,4,1488,371,41082.32733389101,113.51450336718494
+"Rebuilt features, XGBoost on the Nottingham delay directly",3,0,1487,372,28359.15464277842,103.9372886563501
+"Rebuilt features, XGBoost on the Nottingham delay directly",3,1,1487,372,34471.214635005286,111.88411126822554
+"Rebuilt features, XGBoost on the Nottingham delay directly",3,2,1487,372,43199.34570042137,120.71492632422395
+"Rebuilt features, XGBoost on the Nottingham delay directly",3,3,1487,372,35099.23933020725,123.9360007680552
+"Rebuilt features, XGBoost on the Nottingham delay directly",3,4,1488,371,23485.11866951062,110.28673890723051
+"Rebuilt features, XGBoost on the Nottingham delay directly",4,0,1487,372,32105.188612515343,117.9974084868226
+"Rebuilt features, XGBoost on the Nottingham delay directly",4,1,1487,372,46845.67541797214,120.04323887312285
+"Rebuilt features, XGBoost on the Nottingham delay directly",4,2,1487,372,25008.811253337866,110.66249294306643
+"Rebuilt features, XGBoost on the Nottingham delay directly",4,3,1487,372,37154.31384276121,117.68162992292194
+"Rebuilt features, XGBoost on the Nottingham delay directly",4,4,1488,371,18301.124995903003,101.011193666818
+"Rebuilt features, XGBoost on the Nottingham delay directly",5,0,1487,372,27923.617216674622,115.7356078849044
+"Rebuilt features, XGBoost on the Nottingham delay directly",5,1,1487,372,25033.098546160156,107.56914090693638
+"Rebuilt features, XGBoost on the Nottingham delay directly",5,2,1487,372,26448.916373723663,107.92206031885199
+"Rebuilt features, XGBoost on the Nottingham delay directly",5,3,1487,372,48437.80683298395,124.47689646802922
+"Rebuilt features, XGBoost on the Nottingham delay directly",5,4,1488,371,32565.89085133162,110.1878866971021
+"Rebuilt features, XGBoost on the Nottingham delay directly",6,0,1487,372,25013.59017758067,113.57297105959026
+"Rebuilt features, XGBoost on the Nottingham delay directly",6,1,1487,372,27147.7071820437,110.8431380607428
+"Rebuilt features, XGBoost on the Nottingham delay directly",6,2,1487,372,35258.41866769154,117.20275727074633
+"Rebuilt features, XGBoost on the Nottingham delay directly",6,3,1487,372,38086.780835807935,113.94637944268923
+"Rebuilt features, XGBoost on the Nottingham delay directly",6,4,1488,371,35891.39081189223,111.5125854820254
+"Rebuilt features, XGBoost on the Nottingham delay directly",7,0,1487,372,31398.15039828565,107.32918773751746
+"Rebuilt features, XGBoost on the Nottingham delay directly",7,1,1487,372,37571.15047984221,118.70510511244497
+"Rebuilt features, XGBoost on the Nottingham delay directly",7,2,1487,372,27620.62126444158,110.54180866063282
+"Rebuilt features, XGBoost on the Nottingham delay directly",7,3,1487,372,30244.7164375486,109.91812373104916
+"Rebuilt features, XGBoost on the Nottingham delay directly",7,4,1488,371,33143.46090531092,120.64699690650416
+"Rebuilt features, XGBoost on the Nottingham delay directly",8,0,1487,372,28944.60167362612,110.49928996063048
+"Rebuilt features, XGBoost on the Nottingham delay directly",8,1,1487,372,33853.10796179635,114.36460798914715
+"Rebuilt features, XGBoost on the Nottingham delay directly",8,2,1487,372,22285.33234467125,100.89471336718529
+"Rebuilt features, XGBoost on the Nottingham delay directly",8,3,1487,372,38415.289738330284,118.79166700690985
+"Rebuilt features, XGBoost on the Nottingham delay directly",8,4,1488,371,33808.95514726824,117.02480396540017
+"Rebuilt features, XGBoost on the Nottingham delay directly",9,0,1487,372,27872.36963577312,107.50857102005712
+"Rebuilt features, XGBoost on the Nottingham delay directly",9,1,1487,372,24356.32901725197,110.08011339428604
+"Rebuilt features, XGBoost on the Nottingham delay directly",9,2,1487,372,32528.98694947186,116.13457069073313
+"Rebuilt features, XGBoost on the Nottingham delay directly",9,3,1487,372,38008.902614369086,113.86383716778089
+"Rebuilt features, XGBoost on the Nottingham delay directly",9,4,1488,371,38210.69880119495,121.02364537143964
+"Broken stick, then XGBoost on the remainder",0,0,1487,372,23224.133521549607,106.24203809964699
+"Broken stick, then XGBoost on the remainder",0,1,1487,372,26784.73981702213,116.79358888568267
+"Broken stick, then XGBoost on the remainder",0,2,1487,372,43573.71151291238,119.81939718066876
+"Broken stick, then XGBoost on the remainder",0,3,1487,372,21020.72530874112,104.09543220377915
+"Broken stick, then XGBoost on the remainder",0,4,1488,371,27339.73059109453,104.74943762495774
+"Broken stick, then XGBoost on the remainder",1,0,1487,372,25018.350042798,108.99976432097729
+"Broken stick, then XGBoost on the remainder",1,1,1487,372,30133.04458256482,114.72447240727921
+"Broken stick, then XGBoost on the remainder",1,2,1487,372,22880.49758892576,106.01655428370157
+"Broken stick, then XGBoost on the remainder",1,3,1487,372,25873.221756537594,109.74378989266869
+"Broken stick, then XGBoost on the remainder",1,4,1488,371,36672.553773621716,109.66713227613599
+"Broken stick, then XGBoost on the remainder",2,0,1487,372,26451.807729248503,113.98236444953598
+"Broken stick, then XGBoost on the remainder",2,1,1487,372,24221.932689639514,105.28615588184434
+"Broken stick, then XGBoost on the remainder",2,2,1487,372,21341.556252253624,106.18923300242619
+"Broken stick, then XGBoost on the remainder",2,3,1487,372,27743.319315033874,110.43347957708907
+"Broken stick, then XGBoost on the remainder",2,4,1488,371,40858.460154286506,112.46977797021934
+"Broken stick, then XGBoost on the remainder",3,0,1487,372,27173.063083430126,100.84383428351072
+"Broken stick, then XGBoost on the remainder",3,1,1487,372,21607.439244745063,103.8809559545066
+"Broken stick, then XGBoost on the remainder",3,2,1487,372,40441.24750782664,116.67880921104528
+"Broken stick, then XGBoost on the remainder",3,3,1487,372,28983.013120511976,118.91973727066583
+"Broken stick, then XGBoost on the remainder",3,4,1488,371,22606.157470720435,107.59608381898776
+"Broken stick, then XGBoost on the remainder",4,0,1487,372,31728.76701747497,116.64724821881252
+"Broken stick, then XGBoost on the remainder",4,1,1487,372,38116.02997773611,114.30704334760439
+"Broken stick, then XGBoost on the remainder",4,2,1487,372,18187.146440227454,103.76491444814538
+"Broken stick, then XGBoost on the remainder",4,3,1487,372,35240.707235760194,114.06961429320114
+"Broken stick, then XGBoost on the remainder",4,4,1488,371,18182.241802620654,101.07498964524422
+"Broken stick, then XGBoost on the remainder",5,0,1487,372,26150.333240105905,111.71180334555687
+"Broken stick, then XGBoost on the remainder",5,1,1487,372,18704.643773519543,105.82706180291866
+"Broken stick, then XGBoost on the remainder",5,2,1487,372,18866.055461483527,99.71487875507025
+"Broken stick, then XGBoost on the remainder",5,3,1487,372,44697.22624083117,119.5409782659589
+"Broken stick, then XGBoost on the remainder",5,4,1488,371,32685.957584212367,111.11717450201856
+"Broken stick, then XGBoost on the remainder",6,0,1487,372,24192.106283906796,112.22428063200913
+"Broken stick, then XGBoost on the remainder",6,1,1487,372,25372.087647431348,108.8318564728626
+"Broken stick, then XGBoost on the remainder",6,2,1487,372,27744.82515014654,110.2890155964272
+"Broken stick, then XGBoost on the remainder",6,3,1487,372,29483.786094297095,109.87737524710829
+"Broken stick, then XGBoost on the remainder",6,4,1488,371,34846.948796062024,109.32520062706259
+"Broken stick, then XGBoost on the remainder",7,0,1487,372,28965.587464166143,104.18353286183162
+"Broken stick, then XGBoost on the remainder",7,1,1487,372,28789.81932346084,112.32201251479883
+"Broken stick, then XGBoost on the remainder",7,2,1487,372,20692.76453376841,103.81830560405125
+"Broken stick, then XGBoost on the remainder",7,3,1487,372,29234.559189656113,108.07263852091633
+"Broken stick, then XGBoost on the remainder",7,4,1488,371,32881.49488018572,120.88739058768272
+"Broken stick, then XGBoost on the remainder",8,0,1487,372,28896.37782506838,109.54696299320979
+"Broken stick, then XGBoost on the remainder",8,1,1487,372,27353.790199206145,108.48770383262848
+"Broken stick, then XGBoost on the remainder",8,2,1487,372,22143.309070533007,101.22545850754332
+"Broken stick, then XGBoost on the remainder",8,3,1487,372,36605.77888394793,115.88221508570996
+"Broken stick, then XGBoost on the remainder",8,4,1488,371,26365.073004560712,114.46149745374453
+"Broken stick, then XGBoost on the remainder",9,0,1487,372,20055.105659760466,103.78397733155522
+"Broken stick, then XGBoost on the remainder",9,1,1487,372,23830.819077211792,109.22245240096203
+"Broken stick, then XGBoost on the remainder",9,2,1487,372,25845.064301294584,110.26296487560971
+"Broken stick, then XGBoost on the remainder",9,3,1487,372,34157.330014793595,112.38259332339356
+"Broken stick, then XGBoost on the remainder",9,4,1488,371,37665.92698250278,118.46475850842114
+Rebuilt features with weekday-and-hour target means,0,0,1487,372,23862.03572906885,104.85194987635458
+Rebuilt features with weekday-and-hour target means,0,1,1487,372,29399.57060582615,120.83885747386563
+Rebuilt features with weekday-and-hour target means,0,2,1487,372,42996.46065024504,116.830062958502
+Rebuilt features with weekday-and-hour target means,0,3,1487,372,22625.368673803274,107.73704057611445
+Rebuilt features with weekday-and-hour target means,0,4,1488,371,27295.27654617363,105.8101226724383
+Rebuilt features with weekday-and-hour target means,1,0,1487,372,25703.889906002914,108.3521091886746
+Rebuilt features with weekday-and-hour target means,1,1,1487,372,30946.74111621531,116.26802610453738
+Rebuilt features with weekday-and-hour target means,1,2,1487,372,23311.06280575407,105.96308739980061
+Rebuilt features with weekday-and-hour target means,1,3,1487,372,26669.8319686083,110.85016883829589
+Rebuilt features with weekday-and-hour target means,1,4,1488,371,37790.976301903305,110.52196860506207
+Rebuilt features with weekday-and-hour target means,2,0,1487,372,28130.062930447453,118.15424771526808
+Rebuilt features with weekday-and-hour target means,2,1,1487,372,24683.141828008105,106.02785937568193
+Rebuilt features with weekday-and-hour target means,2,2,1487,372,22477.817265173835,105.34518716700616
+Rebuilt features with weekday-and-hour target means,2,3,1487,372,28045.35994039524,109.05310062631484
+Rebuilt features with weekday-and-hour target means,2,4,1488,371,41642.715815607,114.35423167760803
+Rebuilt features with weekday-and-hour target means,3,0,1487,372,28177.401753234797,103.8945168525942
+Rebuilt features with weekday-and-hour target means,3,1,1487,372,22609.285692523805,105.16245793655355
+Rebuilt features with weekday-and-hour target means,3,2,1487,372,42058.60206662855,119.24191286743329
+Rebuilt features with weekday-and-hour target means,3,3,1487,372,30202.818560864307,121.6890925284355
+Rebuilt features with weekday-and-hour target means,3,4,1488,371,23891.429852943285,109.1474530407682
+Rebuilt features with weekday-and-hour target means,4,0,1487,372,32915.50509845913,117.26940036845464
+Rebuilt features with weekday-and-hour target means,4,1,1487,372,39308.72066702179,117.47744789527309
+Rebuilt features with weekday-and-hour target means,4,2,1487,372,19442.898477314222,105.43656205874618
+Rebuilt features with weekday-and-hour target means,4,3,1487,372,34311.73640252415,112.02284232519006
+Rebuilt features with weekday-and-hour target means,4,4,1488,371,19128.73188100953,100.74968324645832
+Rebuilt features with weekday-and-hour target means,5,0,1487,372,26071.960000944207,111.5831965361872
+Rebuilt features with weekday-and-hour target means,5,1,1487,372,20605.446863162815,108.06204625098935
+Rebuilt features with weekday-and-hour target means,5,2,1487,372,18736.50915158916,98.06775400971854
+Rebuilt features with weekday-and-hour target means,5,3,1487,372,45491.199051690186,121.56518389076315
+Rebuilt features with weekday-and-hour target means,5,4,1488,371,35038.50608483318,115.56340785296459
+Rebuilt features with weekday-and-hour target means,6,0,1487,372,23867.88616590428,110.28557547189857
+Rebuilt features with weekday-and-hour target means,6,1,1487,372,26489.525436628268,109.93825302841843
+Rebuilt features with weekday-and-hour target means,6,2,1487,372,30373.149451776073,113.34895064241142
+Rebuilt features with weekday-and-hour target means,6,3,1487,372,29024.30044945069,110.05940767513809
+Rebuilt features with weekday-and-hour target means,6,4,1488,371,35552.4919209997,110.66676861642185
+Rebuilt features with weekday-and-hour target means,7,0,1487,372,30361.683401285325,107.39535935463444
+Rebuilt features with weekday-and-hour target means,7,1,1487,372,28479.243977408205,110.52254325087353
+Rebuilt features with weekday-and-hour target means,7,2,1487,372,23217.30388389558,107.86280206454697
+Rebuilt features with weekday-and-hour target means,7,3,1487,372,29344.686428971378,107.8973111080867
+Rebuilt features with weekday-and-hour target means,7,4,1488,371,34151.68756867969,122.21786822912829
+Rebuilt features with weekday-and-hour target means,8,0,1487,372,28942.82783355166,110.07103953822967
+Rebuilt features with weekday-and-hour target means,8,1,1487,372,29162.741399688206,110.74803726262944
+Rebuilt features with weekday-and-hour target means,8,2,1487,372,21389.603847457613,97.6682995045057
+Rebuilt features with weekday-and-hour target means,8,3,1487,372,37923.51920596,117.3887063969848
+Rebuilt features with weekday-and-hour target means,8,4,1488,371,26162.468018252694,114.9132536839282
+Rebuilt features with weekday-and-hour target means,9,0,1487,372,21533.11423015447,106.04670923499651
+Rebuilt features with weekday-and-hour target means,9,1,1487,372,23830.701816908353,107.87339181541115
+Rebuilt features with weekday-and-hour target means,9,2,1487,372,26619.305202666845,110.91334028910565
+Rebuilt features with weekday-and-hour target means,9,3,1487,372,36119.126564507234,114.83091569299339
+Rebuilt features with weekday-and-hour target means,9,4,1488,371,37293.53134192568,118.24117857940756
+Rebuilt features without group: sheffield state,0,0,1487,372,23746.03725820154,106.53722247257028
+Rebuilt features without group: sheffield state,0,1,1487,372,27759.351774322866,119.42114674147739
+Rebuilt features without group: sheffield state,0,2,1487,372,44091.17113134385,121.08991190182266
+Rebuilt features without group: sheffield state,0,3,1487,372,21036.78294472399,104.21374305089314
+Rebuilt features without group: sheffield state,0,4,1488,371,27948.61919813578,106.58951921283074
+Rebuilt features without group: sheffield state,1,0,1487,372,25336.64177674277,109.83363088484734
+Rebuilt features without group: sheffield state,1,1,1487,372,30440.058882909485,115.32813273194016
+Rebuilt features without group: sheffield state,1,2,1487,372,23173.39346261622,107.12507417637815
+Rebuilt features without group: sheffield state,1,3,1487,372,25832.129088835085,109.28062724041682
+Rebuilt features without group: sheffield state,1,4,1488,371,36975.32849718709,111.06578773436841
+Rebuilt features without group: sheffield state,2,0,1487,372,27049.96942347927,115.36539930938393
+Rebuilt features without group: sheffield state,2,1,1487,372,23859.118050266683,104.59517479968328
+Rebuilt features without group: sheffield state,2,2,1487,372,21499.652798352752,106.00308985351235
+Rebuilt features without group: sheffield state,2,3,1487,372,28608.659828984528,111.74427716450025
+Rebuilt features without group: sheffield state,2,4,1488,371,40830.17679215301,113.17165563948392
+Rebuilt features without group: sheffield state,3,0,1487,372,27731.98689062396,101.88876710399505
+Rebuilt features without group: sheffield state,3,1,1487,372,21472.800034823424,103.34249464093998
+Rebuilt features without group: sheffield state,3,2,1487,372,41286.65256891693,118.33353237439228
+Rebuilt features without group: sheffield state,3,3,1487,372,28904.364287516244,119.72017794783397
+Rebuilt features without group: sheffield state,3,4,1488,371,23349.93079950277,110.16178282251897
+Rebuilt features without group: sheffield state,4,0,1487,372,32357.221296254917,118.20649791020219
+Rebuilt features without group: sheffield state,4,1,1487,372,38855.662315618356,114.87612105954078
+Rebuilt features without group: sheffield state,4,2,1487,372,18426.805495166005,104.07119297548648
+Rebuilt features without group: sheffield state,4,3,1487,372,35277.34341845738,113.84096986504011
+Rebuilt features without group: sheffield state,4,4,1488,371,18799.012276974434,103.15999517415091
+Rebuilt features without group: sheffield state,5,0,1487,372,26463.632840588194,112.98008656886316
+Rebuilt features without group: sheffield state,5,1,1487,372,18644.698770800023,105.71051690142642
+Rebuilt features without group: sheffield state,5,2,1487,372,19186.486584642047,100.79471659916703
+Rebuilt features without group: sheffield state,5,3,1487,372,45442.89118471215,120.21357384035664
+Rebuilt features without group: sheffield state,5,4,1488,371,33550.434639471256,113.21993772552983
+Rebuilt features without group: sheffield state,6,0,1487,372,24530.665786329526,112.55085762774432
+Rebuilt features without group: sheffield state,6,1,1487,372,25883.314195539093,110.56988321292785
+Rebuilt features without group: sheffield state,6,2,1487,372,28698.14997829675,113.26088406962734
+Rebuilt features without group: sheffield state,6,3,1487,372,29062.30278798427,108.98666340236862
+Rebuilt features without group: sheffield state,6,4,1488,371,34794.961557233706,109.39086186082537
+Rebuilt features without group: sheffield state,7,0,1487,372,29328.803027850656,105.11086521866501
+Rebuilt features without group: sheffield state,7,1,1487,372,28481.449657914418,110.74540262324835
+Rebuilt features without group: sheffield state,7,2,1487,372,21629.108143696867,105.49596909553775
+Rebuilt features without group: sheffield state,7,3,1487,372,29829.589708479303,109.99809923479634
+Rebuilt features without group: sheffield state,7,4,1488,371,33344.73018165786,120.98741464537751
+Rebuilt features without group: sheffield state,8,0,1487,372,29212.730117871204,110.25518933419258
+Rebuilt features without group: sheffield state,8,1,1487,372,27826.04265536953,109.21840284588517
+Rebuilt features without group: sheffield state,8,2,1487,372,22056.114872080314,101.55761782584652
+Rebuilt features without group: sheffield state,8,3,1487,372,36909.43048715943,115.86146677694013
+Rebuilt features without group: sheffield state,8,4,1488,371,26903.8638952558,116.22859960489195
+Rebuilt features without group: sheffield state,9,0,1487,372,20222.798092918878,104.09788284250484
+Rebuilt features without group: sheffield state,9,1,1487,372,23907.112759678563,108.65796177361601
+Rebuilt features without group: sheffield state,9,2,1487,372,26313.282469923353,111.37366707094255
+Rebuilt features without group: sheffield state,9,3,1487,372,34560.782212730875,112.64628567234162
+Rebuilt features without group: sheffield state,9,4,1488,371,37939.75920918718,119.88859550907927
+Rebuilt features without group: delay history,0,0,1487,372,24284.673339117948,107.62591231253839
+Rebuilt features without group: delay history,0,1,1487,372,28185.887295457032,120.58823357858965
+Rebuilt features without group: delay history,0,2,1487,372,43254.24686874951,118.40741145995355
+Rebuilt features without group: delay history,0,3,1487,372,23396.07548975512,110.62484518686931
+Rebuilt features without group: delay history,0,4,1488,371,27763.679872666748,105.91041407623702
+Rebuilt features without group: delay history,1,0,1487,372,25166.260982358042,108.1291084238278
+Rebuilt features without group: delay history,1,1,1487,372,31212.989003399383,115.8231389240552
+Rebuilt features without group: delay history,1,2,1487,372,24771.677887153677,110.68712663650513
+Rebuilt features without group: delay history,1,3,1487,372,26439.436363129087,110.82079866881011
+Rebuilt features without group: delay history,1,4,1488,371,38224.81726226548,114.72145034296493
+Rebuilt features without group: delay history,2,0,1487,372,27404.226989465104,116.21908355528309
+Rebuilt features without group: delay history,2,1,1487,372,25241.943849005416,108.86449769748154
+Rebuilt features without group: delay history,2,2,1487,372,22606.97253047252,108.50476078833303
+Rebuilt features without group: delay history,2,3,1487,372,28187.867075098417,109.91084547965757
+Rebuilt features without group: delay history,2,4,1488,371,40702.12817077748,114.38120421951993
+Rebuilt features without group: delay history,3,0,1487,372,28375.28549931869,107.4000385076769
+Rebuilt features without group: delay history,3,1,1487,372,21964.911288288688,104.63027872065062
+Rebuilt features without group: delay history,3,2,1487,372,41203.44432136069,118.0493063055059
+Rebuilt features without group: delay history,3,3,1487,372,30422.69985574498,120.98876026112546
+Rebuilt features without group: delay history,3,4,1488,371,24282.76158110512,110.59689748512125
+Rebuilt features without group: delay history,4,0,1487,372,33440.60673337954,118.2390844386111
+Rebuilt features without group: delay history,4,1,1487,372,40110.245555944406,120.19038327599084
+Rebuilt features without group: delay history,4,2,1487,372,18866.323748486622,104.31146798082577
+Rebuilt features without group: delay history,4,3,1487,372,35052.39294465374,116.62321074290942
+Rebuilt features without group: delay history,4,4,1488,371,19240.970803366472,102.03250553922832
+Rebuilt features without group: delay history,5,0,1487,372,27147.949565013634,115.00353342486966
+Rebuilt features without group: delay history,5,1,1487,372,19133.041961741357,105.29134414016559
+Rebuilt features without group: delay history,5,2,1487,372,19456.288773678312,102.02707717239215
+Rebuilt features without group: delay history,5,3,1487,372,45547.78269623632,123.77292585885652
+Rebuilt features without group: delay history,5,4,1488,371,35056.2290944209,115.63150947755881
+Rebuilt features without group: delay history,6,0,1487,372,24726.92703334981,113.24039742254442
+Rebuilt features without group: delay history,6,1,1487,372,26642.399439573663,112.10673156989517
+Rebuilt features without group: delay history,6,2,1487,372,30716.801141325548,116.25593249195366
+Rebuilt features without group: delay history,6,3,1487,372,28509.802394986233,107.29457983406641
+Rebuilt features without group: delay history,6,4,1488,371,36508.93130989486,115.04538909829851
+Rebuilt features without group: delay history,7,0,1487,372,30249.270052005206,105.97329368898946
+Rebuilt features without group: delay history,7,1,1487,372,28378.495036246677,111.87864063632104
+Rebuilt features without group: delay history,7,2,1487,372,22237.39457197278,107.29196444890832
+Rebuilt features without group: delay history,7,3,1487,372,29607.659638376364,111.21226610163207
+Rebuilt features without group: delay history,7,4,1488,371,34255.35232869841,124.09263901826185
+Rebuilt features without group: delay history,8,0,1487,372,29767.487853786297,114.42072470021505
+Rebuilt features without group: delay history,8,1,1487,372,28790.198509836526,110.690620909455
+Rebuilt features without group: delay history,8,2,1487,372,22585.96982727993,101.88234463558402
+Rebuilt features without group: delay history,8,3,1487,372,37974.99050263074,118.53868080467306
+Rebuilt features without group: delay history,8,4,1488,371,27372.149805068217,115.77713839127368
+Rebuilt features without group: delay history,9,0,1487,372,21295.06166064588,106.452443149782
+Rebuilt features without group: delay history,9,1,1487,372,24512.176923010316,110.18171623188962
+Rebuilt features without group: delay history,9,2,1487,372,27142.68761629761,113.68303988569527
+Rebuilt features without group: delay history,9,3,1487,372,35213.76921513748,113.6067391159714
+Rebuilt features without group: delay history,9,4,1488,371,38371.512980837484,120.26910765537355
+Rebuilt features without group: route,0,0,1487,372,23400.048221221285,106.04403567314148
+Rebuilt features without group: route,0,1,1487,372,26910.160494288186,117.14388449474048
+Rebuilt features without group: route,0,2,1487,372,43863.44159651083,119.63410186767578
+Rebuilt features without group: route,0,3,1487,372,20797.034534633847,103.7889465926796
+Rebuilt features without group: route,0,4,1488,371,27286.65525560376,104.87809210517658
+Rebuilt features without group: route,1,0,1487,372,25071.836117240702,108.23685056676146
+Rebuilt features without group: route,1,1,1487,372,30137.07119448776,114.11996303066131
+Rebuilt features without group: route,1,2,1487,372,23262.858574643567,107.12607453459053
+Rebuilt features without group: route,1,3,1487,372,26024.093253870797,110.15124657077175
+Rebuilt features without group: route,1,4,1488,371,36754.18814055259,109.50285502842495
+Rebuilt features without group: route,2,0,1487,372,26908.16442637555,114.97692399383872
+Rebuilt features without group: route,2,1,1487,372,23853.04273666686,105.18430848275462
+Rebuilt features without group: route,2,2,1487,372,21242.34953101679,105.51878472810151
+Rebuilt features without group: route,2,3,1487,372,28137.778688494567,111.35248074480282
+Rebuilt features without group: route,2,4,1488,371,40789.881421388935,113.1407173547462
+Rebuilt features without group: route,3,0,1487,372,27636.711565875077,101.9548840266402
+Rebuilt features without group: route,3,1,1487,372,21961.882109214108,105.4095625159561
+Rebuilt features without group: route,3,2,1487,372,40632.401232960656,117.24136200771537
+Rebuilt features without group: route,3,3,1487,372,29236.335774498155,118.58276642009776
+Rebuilt features without group: route,3,4,1488,371,23082.88900477533,108.38608990589563
+Rebuilt features without group: route,4,0,1487,372,32262.33982796165,117.08410624022125
+Rebuilt features without group: route,4,1,1487,372,38684.71100799162,116.00459348514516
+Rebuilt features without group: route,4,2,1487,372,18059.265389566976,103.31310393220635
+Rebuilt features without group: route,4,3,1487,372,35171.02591392919,113.89377296611826
+Rebuilt features without group: route,4,4,1488,371,18299.73716229708,100.68830205552341
+Rebuilt features without group: route,5,0,1487,372,26075.757254883258,111.91917019505655
+Rebuilt features without group: route,5,1,1487,372,18627.08932224073,105.21838755761424
+Rebuilt features without group: route,5,2,1487,372,18812.70887007854,99.57964847485225
+Rebuilt features without group: route,5,3,1487,372,45206.26355949758,120.02863416364116
+Rebuilt features without group: route,5,4,1488,371,32779.702671901214,110.78822860306485
+Rebuilt features without group: route,6,0,1487,372,24109.15337196429,111.03979015606706
+Rebuilt features without group: route,6,1,1487,372,25409.905021951836,108.7395259898196
+Rebuilt features without group: route,6,2,1487,372,28421.674824926577,111.85293866229314
+Rebuilt features without group: route,6,3,1487,372,29190.282736565776,109.7103896314098
+Rebuilt features without group: route,6,4,1488,371,35328.461337645924,110.5541981494009
+Rebuilt features without group: route,7,0,1487,372,29463.66930018477,104.4287151521252
+Rebuilt features without group: route,7,1,1487,372,27987.836978628642,110.52186988630602
+Rebuilt features without group: route,7,2,1487,372,21007.9483320318,103.70383588729366
+Rebuilt features without group: route,7,3,1487,372,29307.230587374048,108.69170707784673
+Rebuilt features without group: route,7,4,1488,371,33302.31421790592,121.37756152294395
+Rebuilt features without group: route,8,0,1487,372,28836.04241898571,110.12904372779272
+Rebuilt features without group: route,8,1,1487,372,27706.448363345236,108.2803866119795
+Rebuilt features without group: route,8,2,1487,372,21913.268735398535,100.97836242439926
+Rebuilt features without group: route,8,3,1487,372,36858.392878196246,116.2446881776215
+Rebuilt features without group: route,8,4,1488,371,26635.631158630982,115.76102906867179
+Rebuilt features without group: route,9,0,1487,372,20464.81889538348,105.2753164255491
+Rebuilt features without group: route,9,1,1487,372,23600.881113783897,108.15371722559775
+Rebuilt features without group: route,9,2,1487,372,26259.14077936893,111.13181154189571
+Rebuilt features without group: route,9,3,1487,372,34711.26572931697,112.26026639630717
+Rebuilt features without group: route,9,4,1488,371,37763.44455354375,119.37900825973469
+Rebuilt features without group: time,0,0,1487,372,23642.149972846866,106.7635041283023
+Rebuilt features without group: time,0,1,1487,372,26885.557990102247,117.70462979552566
+Rebuilt features without group: time,0,2,1487,372,43599.808922443735,119.45129638589839
+Rebuilt features without group: time,0,3,1487,372,20811.097820260864,104.10213434311652
+Rebuilt features without group: time,0,4,1488,371,27460.710551381944,105.67598053965607
+Rebuilt features without group: time,1,0,1487,372,25184.02809076723,108.88516751893106
+Rebuilt features without group: time,1,1,1487,372,30163.410417329884,114.40061555882936
+Rebuilt features without group: time,1,2,1487,372,23268.07119214213,107.20236765953803
+Rebuilt features without group: time,1,3,1487,372,25869.11997679138,110.14901241692164
+Rebuilt features without group: time,1,4,1488,371,36787.015337124205,109.77669442888862
+Rebuilt features without group: time,2,0,1487,372,27018.68828783573,115.22343592489919
+Rebuilt features without group: time,2,1,1487,372,23867.817379739427,105.20656629787979
+Rebuilt features without group: time,2,2,1487,372,21260.279267374783,105.7517496385882
+Rebuilt features without group: time,2,3,1487,372,28228.474482443435,111.57903157511065
+Rebuilt features without group: time,2,4,1488,371,40975.79502210066,113.52479047338275
+Rebuilt features without group: time,3,0,1487,372,27750.281349902216,102.21747229688911
+Rebuilt features without group: time,3,1,1487,372,22068.194936964745,105.52397369569347
+Rebuilt features without group: time,3,2,1487,372,40461.45331808401,117.10815679898826
+Rebuilt features without group: time,3,3,1487,372,28755.21299648293,118.14255088888189
+Rebuilt features without group: time,3,4,1488,371,22827.285589177092,107.7677778465086
+Rebuilt features without group: time,4,0,1487,372,32040.41558733665,116.71909071809502
+Rebuilt features without group: time,4,1,1487,372,38574.96449844448,115.89505889082467
+Rebuilt features without group: time,4,2,1487,372,18051.99006454116,103.44058773402244
+Rebuilt features without group: time,4,3,1487,372,35311.448136981795,114.31260476061092
+Rebuilt features without group: time,4,4,1488,371,18334.1612561715,101.18822304450597
+Rebuilt features without group: time,5,0,1487,372,26169.609356111607,112.03351992689153
+Rebuilt features without group: time,5,1,1487,372,18454.28913991255,104.83474512510402
+Rebuilt features without group: time,5,2,1487,372,19022.682726070267,100.02935308794821
+Rebuilt features without group: time,5,3,1487,372,45113.641394179045,119.84630601636825
+Rebuilt features without group: time,5,4,1488,371,32800.90348365572,111.28192273368732
+Rebuilt features without group: time,6,0,1487,372,24236.36490251301,111.77142072749395
+Rebuilt features without group: time,6,1,1487,372,25502.05576752681,108.70114607900702
+Rebuilt features without group: time,6,2,1487,372,28528.95378793835,112.52895681319698
+Rebuilt features without group: time,6,3,1487,372,28998.48277674337,108.88217935895408
+Rebuilt features without group: time,6,4,1488,371,35094.110056159414,109.75811327499842
+Rebuilt features without group: time,7,0,1487,372,29451.00328078342,104.35646730853665
+Rebuilt features without group: time,7,1,1487,372,27756.234245213876,110.1304168957536
+Rebuilt features without group: time,7,2,1487,372,20969.802389958604,103.91918036758258
+Rebuilt features without group: time,7,3,1487,372,29267.85902904023,108.97070147401543
+Rebuilt features without group: time,7,4,1488,371,33430.72930990683,121.62102943867686
+Rebuilt features without group: time,8,0,1487,372,28956.832843992273,110.4493114717545
+Rebuilt features without group: time,8,1,1487,372,27472.75827400885,108.08222045180618
+Rebuilt features without group: time,8,2,1487,372,21806.407460821563,100.88385697590408
+Rebuilt features without group: time,8,3,1487,372,36848.12842111707,116.14753932337607
+Rebuilt features without group: time,8,4,1488,371,26705.087662347047,115.85373272857255
+Rebuilt features without group: time,9,0,1487,372,20726.770760615673,106.06807434943414
+Rebuilt features without group: time,9,1,1487,372,23694.52581455874,108.2109142836704
+Rebuilt features without group: time,9,2,1487,372,26177.994442161063,110.92891887951923
+Rebuilt features without group: time,9,3,1487,372,34858.91694482465,112.54082386468046
+Rebuilt features without group: time,9,4,1488,371,37800.70025448212,119.31855794233132
+Rebuilt features without group: congestion,0,0,1487,372,23854.890376818537,106.86573493096137
+Rebuilt features without group: congestion,0,1,1487,372,27350.957904111492,117.77583470395817
+Rebuilt features without group: congestion,0,2,1487,372,43547.81893494275,119.40160281683809
+Rebuilt features without group: congestion,0,3,1487,372,20807.781066293606,104.39337233061431
+Rebuilt features without group: congestion,0,4,1488,371,27708.950089557995,105.55895651639953
+Rebuilt features without group: congestion,1,0,1487,372,25115.659110194338,108.57300615823397
+Rebuilt features without group: congestion,1,1,1487,372,30008.45551652689,115.32877707737748
+Rebuilt features without group: congestion,1,2,1487,372,23021.873780888665,106.71485355336179
+Rebuilt features without group: congestion,1,3,1487,372,26194.335780906702,110.41191168754331
+Rebuilt features without group: congestion,1,4,1488,371,37240.51086876013,110.0195949893756
+Rebuilt features without group: congestion,2,0,1487,372,27169.29762135083,114.43415509372629
+Rebuilt features without group: congestion,2,1,1487,372,24082.62102687435,106.29613467185727
+Rebuilt features without group: congestion,2,2,1487,372,21373.809735972143,105.555673286479
+Rebuilt features without group: congestion,2,3,1487,372,28862.310558790377,112.57264603850662
+Rebuilt features without group: congestion,2,4,1488,371,41022.95469623009,113.83467248058062
+Rebuilt features without group: congestion,3,0,1487,372,27843.07649993254,101.77501475426459
+Rebuilt features without group: congestion,3,1,1487,372,22079.619312764116,105.95545493915517
+Rebuilt features without group: congestion,3,2,1487,372,40731.11408053685,117.15877910326886
+Rebuilt features without group: congestion,3,3,1487,372,29595.11923758092,119.62764774855746
+Rebuilt features without group: congestion,3,4,1488,371,23201.66456957805,108.7751282129005
+Rebuilt features without group: congestion,4,0,1487,372,32357.131371771826,117.01762735715477
+Rebuilt features without group: congestion,4,1,1487,372,38503.82986809677,114.9880914418928
+Rebuilt features without group: congestion,4,2,1487,372,17925.564092987457,102.78947790976494
+Rebuilt features without group: congestion,4,3,1487,372,35762.40149085066,114.60487571839363
+Rebuilt features without group: congestion,4,4,1488,371,18312.920742686703,101.97495657928549
+Rebuilt features without group: congestion,5,0,1487,372,26439.637989023206,113.23391709404606
+Rebuilt features without group: congestion,5,1,1487,372,18500.11182078492,105.11699475524246
+Rebuilt features without group: congestion,5,2,1487,372,18949.93225645602,99.45820549995669
+Rebuilt features without group: congestion,5,3,1487,372,45254.37272065455,120.10482735787669
+Rebuilt features without group: congestion,5,4,1488,371,32721.194630365808,110.09852640198247
+Rebuilt features without group: congestion,6,0,1487,372,24267.629124096806,111.53724498133505
+Rebuilt features without group: congestion,6,1,1487,372,25677.283796762338,110.29333080783967
+Rebuilt features without group: congestion,6,2,1487,372,28735.440377356634,111.41254601427303
+Rebuilt features without group: congestion,6,3,1487,372,29040.746297943257,108.9725460339618
+Rebuilt features without group: congestion,6,4,1488,371,36053.11492548898,113.05098630797188
+Rebuilt features without group: congestion,7,0,1487,372,29724.277361217097,105.76143616502003
+Rebuilt features without group: congestion,7,1,1487,372,28535.804027638613,111.28598327534174
+Rebuilt features without group: congestion,7,2,1487,372,21389.661290718763,105.73731452162548
+Rebuilt features without group: congestion,7,3,1487,372,29702.884858116893,108.93288602623888
+Rebuilt features without group: congestion,7,4,1488,371,32815.47812867881,118.85683900776577
+Rebuilt features without group: congestion,8,0,1487,372,29629.350672276807,110.59997396058934
+Rebuilt features without group: congestion,8,1,1487,372,27432.77695402991,107.41716788917459
+Rebuilt features without group: congestion,8,2,1487,372,22363.876951292583,102.02028548332953
+Rebuilt features without group: congestion,8,3,1487,372,36839.834923832845,115.63553953683504
+Rebuilt features without group: congestion,8,4,1488,371,26892.49079377616,115.28574282910945
+Rebuilt features without group: congestion,9,0,1487,372,20508.409158585968,104.88451824906052
+Rebuilt features without group: congestion,9,1,1487,372,23654.1989688948,108.40477883943947
+Rebuilt features without group: congestion,9,2,1487,372,26213.519943630377,111.21847753627326
+Rebuilt features without group: congestion,9,3,1487,372,35045.18921065361,112.31483627647482
+Rebuilt features without group: congestion,9,4,1488,371,38054.56381787402,119.81317089574357
+Rebuilt features without group: historical deviation,0,0,1487,372,23614.66452011212,106.41854250046515
+Rebuilt features without group: historical deviation,0,1,1487,372,26786.758300419096,117.40282546832998
+Rebuilt features without group: historical deviation,0,2,1487,372,44274.841904162946,120.56619362677297
+Rebuilt features without group: historical deviation,0,3,1487,372,20777.267892677526,103.31711017957298
+Rebuilt features without group: historical deviation,0,4,1488,371,27067.893970882484,104.74139931773882
+Rebuilt features without group: historical deviation,1,0,1487,372,25631.8917820697,110.92477849221999
+Rebuilt features without group: historical deviation,1,1,1487,372,30161.81959442105,113.7769931977795
+Rebuilt features without group: historical deviation,1,2,1487,372,23567.940340755897,106.98278516338718
+Rebuilt features without group: historical deviation,1,3,1487,372,26268.210179087095,110.64552023077523
+Rebuilt features without group: historical deviation,1,4,1488,371,36750.15596555123,111.22686296653234
+Rebuilt features without group: historical deviation,2,0,1487,372,27165.86032105066,115.41126915716356
+Rebuilt features without group: historical deviation,2,1,1487,372,23701.13601718184,105.17196609127906
+Rebuilt features without group: historical deviation,2,2,1487,372,20957.066260387048,104.30608084893996
+Rebuilt features without group: historical deviation,2,3,1487,372,28169.376239174908,111.37038767209617
+Rebuilt features without group: historical deviation,2,4,1488,371,41083.623228899756,113.52233761275875
+Rebuilt features without group: historical deviation,3,0,1487,372,27514.138137629227,101.8741818089639
+Rebuilt features without group: historical deviation,3,1,1487,372,21903.143855679235,104.63429483418824
+Rebuilt features without group: historical deviation,3,2,1487,372,40373.13713310499,115.64137368561119
+Rebuilt features without group: historical deviation,3,3,1487,372,29194.856188222897,117.56992204727665
+Rebuilt features without group: historical deviation,3,4,1488,371,22519.06888375743,108.55109223522587
+Rebuilt features without group: historical deviation,4,0,1487,372,32512.787967327902,117.23894975005939
+Rebuilt features without group: historical deviation,4,1,1487,372,38521.66565397347,114.51399731379684
+Rebuilt features without group: historical deviation,4,2,1487,372,18709.814527713093,105.37434731247605
+Rebuilt features without group: historical deviation,4,3,1487,372,35580.52207731988,114.49212375763923
+Rebuilt features without group: historical deviation,4,4,1488,371,18287.748900744922,101.34990354368307
+Rebuilt features without group: historical deviation,5,0,1487,372,26838.96825346592,112.97259736189278
+Rebuilt features without group: historical deviation,5,1,1487,372,18015.200352598804,102.8810264218238
+Rebuilt features without group: historical deviation,5,2,1487,372,18581.76371993723,98.75152066958847
+Rebuilt features without group: historical deviation,5,3,1487,372,45320.63781066015,119.12342684756044
+Rebuilt features without group: historical deviation,5,4,1488,371,32620.72543935615,111.4011846372702
+Rebuilt features without group: historical deviation,6,0,1487,372,24192.222300738627,110.74770299849972
+Rebuilt features without group: historical deviation,6,1,1487,372,25692.185176582596,109.00121706788258
+Rebuilt features without group: historical deviation,6,2,1487,372,28329.107705012128,111.48834872502152
+Rebuilt features without group: historical deviation,6,3,1487,372,28703.677715187812,107.94551410662231
+Rebuilt features without group: historical deviation,6,4,1488,371,35578.21100154415,111.22675019133123
+Rebuilt features without group: historical deviation,7,0,1487,372,29954.55797656365,106.03135585528548
+Rebuilt features without group: historical deviation,7,1,1487,372,28767.047639828135,112.10073771784383
+Rebuilt features without group: historical deviation,7,2,1487,372,20832.863897572355,103.1143009842083
+Rebuilt features without group: historical deviation,7,3,1487,372,29010.048371549114,108.93197872818158
+Rebuilt features without group: historical deviation,7,4,1488,371,33429.94822305402,121.48692088371338
+Rebuilt features without group: historical deviation,8,0,1487,372,28883.41908967744,109.79153149102324
+Rebuilt features without group: historical deviation,8,1,1487,372,27471.11527116796,108.00250509221067
+Rebuilt features without group: historical deviation,8,2,1487,372,22399.34195263381,101.68540348545197
+Rebuilt features without group: historical deviation,8,3,1487,372,37275.09921007776,115.90169034914304
+Rebuilt features without group: historical deviation,8,4,1488,371,26727.32278114923,115.66767350939728
+Rebuilt features without group: historical deviation,9,0,1487,372,20423.84425970389,105.49643147889005
+Rebuilt features without group: historical deviation,9,1,1487,372,22671.563785418897,105.46543890430081
+Rebuilt features without group: historical deviation,9,2,1487,372,25720.59691394186,110.65694199326218
+Rebuilt features without group: historical deviation,9,3,1487,372,34985.37276913944,113.23599680521156
+Rebuilt features without group: historical deviation,9,4,1488,371,38180.83736524573,119.80848634467935
+"Rebuilt features, XGBoost settings chosen inside each fold",0,0,1487,372,22415.249844284444,100.78043234220115
+"Rebuilt features, XGBoost settings chosen inside each fold",0,1,1487,372,26723.631734628892,115.14533781236217
+"Rebuilt features, XGBoost settings chosen inside each fold",0,2,1487,372,43595.44257997661,117.91097755842311
+"Rebuilt features, XGBoost settings chosen inside each fold",0,3,1487,372,20657.242029697954,102.80189602349394
+"Rebuilt features, XGBoost settings chosen inside each fold",0,4,1488,371,27175.802171364325,102.2563648480932
+"Rebuilt features, XGBoost settings chosen inside each fold",1,0,1487,372,24331.50630532248,106.25071609661143
+"Rebuilt features, XGBoost settings chosen inside each fold",1,1,1487,372,29678.250127846597,111.54032534937704
+"Rebuilt features, XGBoost settings chosen inside each fold",1,2,1487,372,22725.061336627292,105.69195605862525
+"Rebuilt features, XGBoost settings chosen inside each fold",1,3,1487,372,25655.54140532244,106.63829534797259
+"Rebuilt features, XGBoost settings chosen inside each fold",1,4,1488,371,36602.86982360499,107.94670524494346
+"Rebuilt features, XGBoost settings chosen inside each fold",2,0,1487,372,26462.89294258573,112.27945276485977
+"Rebuilt features, XGBoost settings chosen inside each fold",2,1,1487,372,23521.266976675586,102.73693490797474
+"Rebuilt features, XGBoost settings chosen inside each fold",2,2,1487,372,20811.907571558113,102.29424726834861
+"Rebuilt features, XGBoost settings chosen inside each fold",2,3,1487,372,27671.22709358683,106.0580564929593
+"Rebuilt features, XGBoost settings chosen inside each fold",2,4,1488,371,41063.07162612164,114.41812427860064
+"Rebuilt features, XGBoost settings chosen inside each fold",3,0,1487,372,26938.93848054075,98.24150060838268
+"Rebuilt features, XGBoost settings chosen inside each fold",3,1,1487,372,21279.05354795377,101.74975188060473
+"Rebuilt features, XGBoost settings chosen inside each fold",3,2,1487,372,40525.837316225174,113.68127041478311
+"Rebuilt features, XGBoost settings chosen inside each fold",3,3,1487,372,28324.805690598398,114.72917958741547
+"Rebuilt features, XGBoost settings chosen inside each fold",3,4,1488,371,22448.68433978268,105.59095795006765
+"Rebuilt features, XGBoost settings chosen inside each fold",4,0,1487,372,31851.816531032182,113.81614186686855
+"Rebuilt features, XGBoost settings chosen inside each fold",4,1,1487,372,38092.66074571512,111.09422595526583
+"Rebuilt features, XGBoost settings chosen inside each fold",4,2,1487,372,16993.013239378433,99.60324413032941
+"Rebuilt features, XGBoost settings chosen inside each fold",4,3,1487,372,35149.02486935193,112.1458196537469
+"Rebuilt features, XGBoost settings chosen inside each fold",4,4,1488,371,17544.110238200446,97.19048138641604
+"Rebuilt features, XGBoost settings chosen inside each fold",5,0,1487,372,26520.44796154619,110.97154423498338
+"Rebuilt features, XGBoost settings chosen inside each fold",5,1,1487,372,18072.902216248858,103.57117274499709
+"Rebuilt features, XGBoost settings chosen inside each fold",5,2,1487,372,18227.83926794026,97.05282164645452
+"Rebuilt features, XGBoost settings chosen inside each fold",5,3,1487,372,45084.566089820815,119.41830778634676
+"Rebuilt features, XGBoost settings chosen inside each fold",5,4,1488,371,32868.40109315562,108.67893591209885
+"Rebuilt features, XGBoost settings chosen inside each fold",6,0,1487,372,23395.794527770526,107.3156582514445
+"Rebuilt features, XGBoost settings chosen inside each fold",6,1,1487,372,25151.47251874595,106.17154400323027
+"Rebuilt features, XGBoost settings chosen inside each fold",6,2,1487,372,28268.184957974147,108.9822526336998
+"Rebuilt features, XGBoost settings chosen inside each fold",6,3,1487,372,27802.052518369852,104.40876306513304
+"Rebuilt features, XGBoost settings chosen inside each fold",6,4,1488,371,35319.307377464705,109.49184902016364
+"Rebuilt features, XGBoost settings chosen inside each fold",7,0,1487,372,29175.984012609537,103.15067894228044
+"Rebuilt features, XGBoost settings chosen inside each fold",7,1,1487,372,27927.946346792836,110.38130609450802
+"Rebuilt features, XGBoost settings chosen inside each fold",7,2,1487,372,20635.749956666514,100.46301298244025
+"Rebuilt features, XGBoost settings chosen inside each fold",7,3,1487,372,29396.26212987553,107.39357028468963
+"Rebuilt features, XGBoost settings chosen inside each fold",7,4,1488,371,32744.484281477336,118.10803070479648
+"Rebuilt features, XGBoost settings chosen inside each fold",8,0,1487,372,28899.015096875904,109.78601584895965
+"Rebuilt features, XGBoost settings chosen inside each fold",8,1,1487,372,27349.544139195943,105.8014718947872
+"Rebuilt features, XGBoost settings chosen inside each fold",8,2,1487,372,21005.21187734182,96.12895219877203
+"Rebuilt features, XGBoost settings chosen inside each fold",8,3,1487,372,36954.62581590075,114.662415166055
+"Rebuilt features, XGBoost settings chosen inside each fold",8,4,1488,371,25624.10421265234,110.12321276806114
+"Rebuilt features, XGBoost settings chosen inside each fold",9,0,1487,372,19876.486367883765,103.3485941015264
+"Rebuilt features, XGBoost settings chosen inside each fold",9,1,1487,372,23283.495943798527,104.90722535246162
+"Rebuilt features, XGBoost settings chosen inside each fold",9,2,1487,372,25132.442255513888,106.70496175622428
+"Rebuilt features, XGBoost settings chosen inside each fold",9,3,1487,372,34502.60986637034,109.34496137147309
+"Rebuilt features, XGBoost settings chosen inside each fold",9,4,1488,371,37713.08760338837,116.43830300791244
+Blend of four models (final),0,0,1487,372,22851.430508390313,103.88179643902279
+Blend of four models (final),0,1,1487,372,26105.491692333042,115.154423267935
+Blend of four models (final),0,2,1487,372,43149.17976442337,118.44423959088546
+Blend of four models (final),0,3,1487,372,20305.84494521179,102.33849983350088
+Blend of four models (final),0,4,1488,371,26633.931743771882,102.67722300216509
+Blend of four models (final),1,0,1487,372,24375.205816478712,105.91835687219186
+Blend of four models (final),1,1,1487,372,29614.85594086143,112.7089678982997
+Blend of four models (final),1,2,1487,372,22501.88489007675,104.60753293009326
+Blend of four models (final),1,3,1487,372,25189.137923401497,107.69526860422546
+Blend of four models (final),1,4,1488,371,36342.17406654966,109.28543911799369
+Blend of four models (final),2,0,1487,372,26109.52181614085,113.37615673078068
+Blend of four models (final),2,1,1487,372,23276.017487598823,103.71303015577399
+Blend of four models (final),2,2,1487,372,20503.94240666598,103.21223357785793
+Blend of four models (final),2,3,1487,372,27512.15833452504,108.09748500679085
+Blend of four models (final),2,4,1488,371,40320.141903614895,111.56141183372587
+Blend of four models (final),3,0,1487,372,26897.24986186922,100.28452221570899
+Blend of four models (final),3,1,1487,372,20575.86919059898,100.70897279743338
+Blend of four models (final),3,2,1487,372,40066.84755165977,114.94190377894213
+Blend of four models (final),3,3,1487,372,28306.684226259305,116.36870322047393
+Blend of four models (final),3,4,1488,371,22317.747465634264,106.49081773418317
+Blend of four models (final),4,0,1487,372,31361.31192437788,114.2394914026563
+Blend of four models (final),4,1,1487,372,38128.901662005876,113.8067358569315
+Blend of four models (final),4,2,1487,372,17270.527539017774,101.35044741303889
+Blend of four models (final),4,3,1487,372,34635.526877731536,112.70394533842689
+Blend of four models (final),4,4,1488,371,17509.593430491153,99.0445347358599
+Blend of four models (final),5,0,1487,372,26043.159340888233,110.91710740142975
+Blend of four models (final),5,1,1487,372,17394.01647564239,101.21117946603731
+Blend of four models (final),5,2,1487,372,18543.39684299495,98.69074253777283
+Blend of four models (final),5,3,1487,372,44452.20662564339,118.68471440031026
+Blend of four models (final),5,4,1488,371,32475.775477014784,109.25825247594297
+Blend of four models (final),6,0,1487,372,23262.076932902368,108.6041460669235
+Blend of four models (final),6,1,1487,372,25087.237335351052,107.77215256281089
+Blend of four models (final),6,2,1487,372,27822.591929600425,110.36439657236369
+Blend of four models (final),6,3,1487,372,27856.560581747242,106.57163874385937
+Blend of four models (final),6,4,1488,371,35003.647406462376,109.67610092433507
+Blend of four models (final),7,0,1487,372,28960.51968028697,102.41071074897143
+Blend of four models (final),7,1,1487,372,27518.190288510184,108.55622373702971
+Blend of four models (final),7,2,1487,372,20507.42991848686,101.92037502203276
+Blend of four models (final),7,3,1487,372,28763.833280431267,107.4685355273435
+Blend of four models (final),7,4,1488,371,32228.631916280232,118.60580998338959
+Blend of four models (final),8,0,1487,372,28060.961093414124,107.36443435223705
+Blend of four models (final),8,1,1487,372,26959.022386735665,106.3002509009408
+Blend of four models (final),8,2,1487,372,21201.874557957675,98.64572355915097
+Blend of four models (final),8,3,1487,372,36273.38633670631,114.79123095160286
+Blend of four models (final),8,4,1488,371,25888.28383321193,112.81286152096567
+Blend of four models (final),9,0,1487,372,19449.7607371452,101.80346153505349
+Blend of four models (final),9,1,1487,372,22790.885320150654,104.97863776759414
+Blend of four models (final),9,2,1487,372,25130.32723425579,108.48182744394902
+Blend of four models (final),9,3,1487,372,34159.37151816405,110.70819307702878
+Blend of four models (final),9,4,1488,371,37321.004141229256,118.12848643995744
+Blend of the R model and the random forest,0,0,1487,372,23387.49547453221,105.3555886999102
+Blend of the R model and the random forest,0,1,1487,372,26243.702228338952,116.45064394018114
+Blend of the R model and the random forest,0,2,1487,372,43095.25004785052,118.83330392078283
+Blend of the R model and the random forest,0,3,1487,372,20492.08685702383,103.71041938511345
+Blend of the R model and the random forest,0,4,1488,371,26320.223487122366,103.41122758987025
+Blend of the R model and the random forest,1,0,1487,372,24234.74669343628,106.02149196319851
+Blend of the R model and the random forest,1,1,1487,372,29784.012739774676,113.69025856173863
+Blend of the R model and the random forest,1,2,1487,372,22945.751831432117,106.17826740490314
+Blend of the R model and the random forest,1,3,1487,372,25146.536390054727,108.54219482385942
+Blend of the R model and the random forest,1,4,1488,371,36693.635473231836,111.57439205369971
+Blend of the R model and the random forest,2,0,1487,372,26309.67706814106,115.19924713201804
+Blend of the R model and the random forest,2,1,1487,372,23378.628217755042,105.00389056739185
+Blend of the R model and the random forest,2,2,1487,372,20344.264978008392,103.55779904499552
+Blend of the R model and the random forest,2,3,1487,372,27748.46761128683,109.31614512014345
+Blend of the R model and the random forest,2,4,1488,371,40325.68779440417,112.48090950611547
+Blend of the R model and the random forest,3,0,1487,372,27195.813675713827,102.0622850987183
+Blend of the R model and the random forest,3,1,1487,372,20440.24780409094,100.9329299526838
+Blend of the R model and the random forest,3,2,1487,372,39959.861465243346,116.22928409400582
+Blend of the R model and the random forest,3,3,1487,372,28532.089231512375,116.81136467887919
+Blend of the R model and the random forest,3,4,1488,371,22843.174097828167,108.66301266380073
+Blend of the R model and the random forest,4,0,1487,372,31433.098416993034,115.00206675564034
+Blend of the R model and the random forest,4,1,1487,372,38426.169528359234,115.69307279733943
+Blend of the R model and the random forest,4,2,1487,372,17398.950324814014,102.05618060031817
+Blend of the R model and the random forest,4,3,1487,372,34384.473150236765,113.490477952083
+Blend of the R model and the random forest,4,4,1488,371,17882.475811379216,100.92567404961038
+Blend of the R model and the random forest,5,0,1487,372,26244.023642819524,112.04460119134306
+Blend of the R model and the random forest,5,1,1487,372,17176.924707045502,101.48788918875367
+Blend of the R model and the random forest,5,2,1487,372,18836.929461561107,100.15971839006298
+Blend of the R model and the random forest,5,3,1487,372,44124.93740194142,119.60708996820264
+Blend of the R model and the random forest,5,4,1488,371,32909.08330684673,110.59639379843729
+Blend of the R model and the random forest,6,0,1487,372,23156.169227548977,108.88518789543741
+Blend of the R model and the random forest,6,1,1487,372,25332.913709636043,109.55355210954305
+Blend of the R model and the random forest,6,2,1487,372,28029.918487313495,111.87706624767395
+Blend of the R model and the random forest,6,3,1487,372,27719.665016404022,107.28628435131557
+Blend of the R model and the random forest,6,4,1488,371,35237.7620630806,111.2615351104629
+Blend of the R model and the random forest,7,0,1487,372,29363.064225634804,104.62616237220655
+Blend of the R model and the random forest,7,1,1487,372,27388.865945757992,108.587676500008
+Blend of the R model and the random forest,7,2,1487,372,20968.313958135877,103.52432075582838
+Blend of the R model and the random forest,7,3,1487,372,28666.79808528501,108.84997159151641
+Blend of the R model and the random forest,7,4,1488,371,32028.06659894537,118.24691903689697
+Blend of the R model and the random forest,8,0,1487,372,27916.047518367253,108.45085017545556
+Blend of the R model and the random forest,8,1,1487,372,27183.21261734957,107.57608479572967
+Blend of the R model and the random forest,8,2,1487,372,21435.857260778936,100.0808552600259
+Blend of the R model and the random forest,8,3,1487,372,36017.615103774166,114.63746484030922
+Blend of the R model and the random forest,8,4,1488,371,26309.6115579557,114.82564952179362
+Blend of the R model and the random forest,9,0,1487,372,19579.298858039467,102.47546156034436
+Blend of the R model and the random forest,9,1,1487,372,22634.888296140198,104.80012999596231
+Blend of the R model and the random forest,9,2,1487,372,25326.015499496516,109.55181301135563
+Blend of the R model and the random forest,9,3,1487,372,34565.32273750708,112.12538596519548
+Blend of the R model and the random forest,9,4,1488,371,37400.9479239064,119.50705274538869

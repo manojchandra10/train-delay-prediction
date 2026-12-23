@@ -1,0 +1,7 @@
+model,reference,mean_difference,ci_low,ci_high,t,p_value,share_of_folds_better,features_removed
+Rebuilt features without group: sheffield state,"Rebuilt features, XGBoost with R settings",179.8656751599852,-104.03110640814964,463.76245672812,1.273186701217638,0.2089590851164009,0.24,1
+Rebuilt features without group: delay history,"Rebuilt features, XGBoost with R settings",812.482657821783,164.37739277805497,1460.5879228655112,2.519259012107303,0.015071900886363364,0.12,11
+Rebuilt features without group: route,"Rebuilt features, XGBoost with R settings",-22.669723233616534,-244.95698626417345,199.61753979694038,-0.2049443311404968,0.8384645984383893,0.54,3
+Rebuilt features without group: time,"Rebuilt features, XGBoost with R settings",-26.728907641361292,-290.03054648708707,236.5727312043645,-0.2040008225815344,0.8391977777622335,0.58,3
+Rebuilt features without group: congestion,"Rebuilt features, XGBoost with R settings",154.7545396734649,-165.7983778397863,475.3074571867161,0.9701702083191102,0.3367264028226368,0.28,6
+Rebuilt features without group: historical deviation,"Rebuilt features, XGBoost with R settings",26.446929452638724,-385.35497186428165,438.24883076955905,0.12905985707245443,0.8978385880646953,0.46,6

@@ -1,0 +1,6 @@
+blend,exact_test_mse,change_from_week_5
+week 5 alone (best single submission),28078.0,0.0
+"week 4 and week 5, equal weights",27916.57631377183,-0.005749116255722275
+"weeks 3, 4 and 5, equal weights",27937.872975613427,-0.004990634104515057
+"all five, equal weights",27897.462959448618,-0.006429839751812216
+best weights found with the test scores (optimistic),27717.77788632222,-0.012829336622187548

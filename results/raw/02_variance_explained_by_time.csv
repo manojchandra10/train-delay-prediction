@@ -1,0 +1,12 @@
+grouping,target,share_of_variance,p_value
+hour,nott_delay,0.04426447291848391,2.1355187679542822e-12
+hour,increment,0.0548387131790006,2.3536012165736824e-16
+hour,shef_delay,0.06789701448283327,1.9886318199357698e-21
+day,nott_delay,0.005898950257004658,0.0893383735576549
+day,increment,0.0019020777360375708,0.7399997138091079
+day,shef_delay,0.008937916798281289,0.010678815688698199
+weekday and hour together (94 cells with data),increment,0.11185370563073298,1.284647382488414e-11
+expected for the cells if only the hour mattered (formula),increment,0.09582131640159136,
+mean over 2000 shuffles of weekday within hour,increment,0.0959083486667696,
+"cells beyond hour alone, F test",increment,0.057014992451732374,0.010182220514470389
+"cells beyond hour alone, permutation test",increment,0.057014992451732374,0.01249375312343828
